@@ -1,0 +1,112 @@
+{
+  "generated_at_utc": "2026-12-11T22:49:23Z",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "bit_count": 10000000,
+  "chunk_size": 4096,
+  "chunk_count": 2442,
+  "repeats": 5,
+  "timed_scope": "audit_split including string normalization, chunk slicing, boundary checks, and tail flush",
+  "times_seconds": [
+    1.005578226999205,
+    0.9646363329993619,
+    0.9655199490007362,
+    0.9669081119973271,
+    0.9703772460015898
+  ],
+  "rates_bits_per_second": [
+    9944527.170045722,
+    10366601.02663437,
+    10357113.812458757,
+    10342244.393154543,
+    10305270.492692092
+  ],
+  "median_seconds": 0.9669081119973271,
+  "median_bits_per_second": 10342244.393154543,
+  "minimum_run_bits_per_second": 9944527.170045722,
+  "gate_bits_per_second": 5000000,
+  "throughput_gate_passed": true,
+  "chunk_cost_accounting": {
+    "boundary_checks": 2441,
+    "boundary_same_bit": 1238,
+    "boundary_changed_bit": 1203,
+    "tail_chunk_size": 1664,
+    "tail_flushes": 1,
+    "state_resets": 0
+  },
+  "result_summary": {
+    "valid_bit_count": 10000000,
+    "run_count": 4995915,
+    "zero_count": 4996577,
+    "one_count": 5003423,
+    "first_run": {
+      "index": 1,
+      "bit": 1,
+      "start": 0,
+      "end": 0,
+      "length": 1,
+      "start_position": 1,
+      "end_position": 1
+    },
+    "last_run": {
+      "index": 4995915,
+      "bit": 1,
+      "start": 9999997,
+      "end": 9999999,
+      "length": 3,
+      "start_position": 9999998,
+      "end_position": 10000000
+    },
+    "longest_run": {
+      "index": 4705304,
+      "bit": 0,
+      "start": 9418360,
+      "end": 9418382,
+      "length": 23,
+      "start_position": 9418361,
+      "end_position": 9418383
+    },
+    "longest_run_tie_count": 1,
+    "anomaly_positions": [],
+    "randomness": {
+      "test": "wald_wolfowitz_runs_normal_approximation",
+      "valid_bit_count": 10000000,
+      "zero_count": 4996577,
+      "one_count": 5003423,
+      "run_count": 4995915,
+      "expected_run_count": 4999998.6566142,
+      "variance": 2499997.406614724,
+      "z_score": -2.5827325561812984,
+      "p_value": 0.009802127518709468,
+      "significance_level": 0.05,
+      "verdict": "non_random",
+      "reasons": [
+        "run count is inconsistent with random ordering"
+      ]
+    },
+    "chunk_status": {
+      "strategy": "fixed_chunk_split",
+      "requested_chunk_size": 4096,
+      "chunk_calls": 2442,
+      "nonempty_chunk_calls": 2442,
+      "empty_chunk_calls": 0,
+      "last_chunk_size": 1664,
+      "processed_bits": 10000000,
+      "boundary_checks": 2441,
+      "boundary_same_bit": 1238,
+      "boundary_changed_bit": 1203,
+      "tail_flushes": 1,
+      "state_resets": 0,
+      "finalized": true,
+      "scanner_state": "fixed_scalar_run_state"
+    },
+    "audit_verdict": "anomalous"
+  },
+  "correctness": {
+    "verified_bits": 200096,
+    "longest_run_start": 39999,
+    "longest_run_length": 97,
+    "auditor_dict_bytes_after_10000_events": 1584,
+    "scanner_working_state": "O(1) current run plus aggregate counters"
+  }
+}

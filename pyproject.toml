@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "run-segment-randomness-audit"
+version = "0.1.0"
+description = "Chunk-safe maximal-run and randomness audit for binary event sequences"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+run-audit = "run_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["run_audit*"]
