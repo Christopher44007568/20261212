@@ -77,7 +77,7 @@ cat shard-*.jsonl | ./bin/interval-coverage-audit
 ## 审计口径
 
 - 区间为闭区间，`lower <= outcome <= upper` 时计为命中，边界值不会被漏掉。
-- 分组键固定为预测记录上的 `model_version` 和 `segment_id`。迟到标签按样本身份和版本核验后回到原预测版本，不会把标签写到当前新版本或其他分段。
+- 分组键固定为预测记录上的 `model_version` 和 `segment_id`。迟到标签按样本身份回到原预测的冻结版本。标签显式携带版本时会做版本核验，版本不一致则拒绝配对并计数；标签不带版本时按样本身份配对。不会把标签写到当前新版本或其他分段。
 - `effective_outcome_count` 是去重后且具有数值结局的预测数。字段缺失、JSON `null` 和空字符串按缺失结局处理，不进入覆盖率分母。
 - `coverage = hit_count / effective_outcome_count`。全局覆盖率由所有有效结局汇总，不是各分段覆盖率的简单平均。
 - `average_width` 是有效结局对应区间宽度的平均值。宽度求和使用 Kahan 补偿。

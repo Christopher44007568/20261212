@@ -186,6 +186,31 @@ func TestLateLabelsBeforeAndAfterPredictionsAndVersionCheck(t *testing.T) {
 	}
 }
 
+func TestVersionlessLateLabelJoinsFrozenPrediction(t *testing.T) {
+	lines := []string{
+		line(map[string]any{"sequence": 1, "sample_id": "s1", "segment_id": "tail", "model_version": "v2", "lower": 0, "upper": 1}),
+		line(map[string]any{"event_type": "label", "sample_id": "s1", "outcome": 5}),
+	}
+	report := runLines(t, lines, DefaultConfig())
+	if report.Diagnostics.LateLabelMatchedCount != 1 || report.Diagnostics.VersionMismatchLabelCount != 0 || report.Diagnostics.UnresolvedPredictionCount != 0 || report.Diagnostics.UnmatchedPendingLabelCount != 0 {
+		t.Fatalf("versionless label diagnostics wrong: %#v", report.Diagnostics)
+	}
+	segment := segmentByKey(t, report, "v2::tail")
+	if segment.EffectiveOutcomeCount != 1 || segment.MissCount != 1 || segment.FirstAnomaly == nil || segment.FirstAnomaly.ModelVersion != "v2" {
+		t.Fatalf("versionless label did not join frozen v2 prediction: %#v", segment)
+	}
+
+	before := []string{
+		line(map[string]any{"event_type": "label", "sample_id": "s2", "outcome": -2}),
+		line(map[string]any{"sequence": 2, "sample_id": "s2", "segment_id": "tail", "model_version": "v3", "lower": 0, "upper": 1}),
+	}
+	beforeReport := runLines(t, before, DefaultConfig())
+	beforeSegment := segmentByKey(t, beforeReport, "v3::tail")
+	if beforeReport.Diagnostics.LateLabelMatchedCount != 1 || beforeSegment.MissDirection != MissBelowLower {
+		t.Fatalf("early versionless label should join later prediction: %#v", beforeReport.Diagnostics)
+	}
+}
+
 func TestMissingOutcomesAndForcedEmptySegment(t *testing.T) {
 	config := DefaultConfig()
 	config.KnownGroups = []GroupKey{{SegmentID: "planned-empty"}}

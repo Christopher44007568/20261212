@@ -358,8 +358,7 @@ func (a *Auditor) addPrediction(record Record) error {
 		// A label can arrive before a prediction that carries its own inline
 		// outcome. Consume the early label so it is not reported unmatched.
 		if identity != "" && len(a.pendingLabels) > 0 {
-			if pendingLabel, ok := a.pendingLabels[matchKey]; ok {
-				delete(a.pendingLabels, matchKey)
+			if pendingLabel, ok := a.takePendingLabel(version, identity); ok {
 				a.diagnostics.LateLabelMatchedCount++
 				_ = pendingLabel
 			}
@@ -370,8 +369,7 @@ func (a *Auditor) addPrediction(record Record) error {
 	group.MissingOutcomeCount++
 	if identity != "" {
 		a.identityGroup[identity] = key
-		if pendingLabel, ok := a.pendingLabels[matchKey]; ok {
-			delete(a.pendingLabels, matchKey)
+		if pendingLabel, ok := a.takePendingLabel(version, identity); ok {
 			group.MissingOutcomeCount--
 			a.diagnostics.LateLabelMatchedCount++
 			if pendingLabel.HasOutcome {
@@ -386,7 +384,7 @@ func (a *Auditor) addPrediction(record Record) error {
 
 func (a *Auditor) addLabel(record Record) error {
 	identity := record.Identity()
-	version := normalizeVersion(record.ModelVersion)
+	version := strings.TrimSpace(record.ModelVersion)
 	matchKey := identityKey{Version: version, ID: identity}
 
 	if identity == "" {
@@ -417,11 +415,19 @@ func (a *Auditor) addLabel(record Record) error {
 	}
 
 	if candidate, ok := a.identityGroup[identity]; ok {
-		if candidate.ModelVersion != version {
+		if version != "" && candidate.ModelVersion != normalizeVersion(version) {
 			a.diagnostics.VersionMismatchLabelCount++
 			a.diagnostics.UnmatchedPendingLabelCount++
 			a.groups[candidate].VersionMismatchCount++
 			a.addWarning(fmt.Sprintf("label %s version %q does not match prediction version %q", identity, version, candidate.ModelVersion))
+			return nil
+		}
+		pendingKey := identityKey{Version: candidate.ModelVersion, ID: identity}
+		if pending, ok := a.pendingPredictions[pendingKey]; ok {
+			delete(a.pendingPredictions, pendingKey)
+			pending.Group.MissingOutcomeCount--
+			a.diagnostics.LateLabelMatchedCount++
+			a.applyOutcome(pending.Group, pending.Record, record.Outcome, pending.Record.Order())
 			return nil
 		}
 		a.diagnostics.DuplicateLabelCount++
@@ -429,14 +435,31 @@ func (a *Auditor) addLabel(record Record) error {
 		return nil
 	}
 
-	if a.config.FrozenVersions[version] {
+	if version != "" && a.config.FrozenVersions[normalizeVersion(version)] {
 		a.diagnostics.LateLabelRejectedCount++
-		a.addWarning(fmt.Sprintf("late label %s rejected for frozen version %q", identity, version))
+		a.addWarning(fmt.Sprintf("late label %s rejected for frozen version %q", identity, normalizeVersion(version)))
 		return nil
 	}
 
 	a.pendingLabels[matchKey] = record
 	return nil
+}
+
+// takePendingLabel finds a label for the prediction version. A label without
+// an explicit version is identity-only and may join the prediction's frozen
+// version.
+func (a *Auditor) takePendingLabel(version, identity string) (Record, bool) {
+	keys := []identityKey{{Version: version, ID: identity}}
+	if version != "" {
+		keys = append(keys, identityKey{Version: "", ID: identity})
+	}
+	for _, key := range keys {
+		if label, ok := a.pendingLabels[key]; ok {
+			delete(a.pendingLabels, key)
+			return label, true
+		}
+	}
+	return Record{}, false
 }
 
 func (a *Auditor) applyOutcome(group *Group, prediction Record, outcome Number, order OrderKey) {
