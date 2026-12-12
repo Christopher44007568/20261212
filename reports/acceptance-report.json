@@ -1,0 +1,266 @@
+{
+  "schema": "dcor-acceptance-report/v1",
+  "passed": true,
+  "check_count": 32,
+  "passed_count": 32,
+  "failed_count": 0,
+  "elapsed_seconds": 0.8871380079945084,
+  "python": "3.12.3",
+  "platform": "linux",
+  "project_root": "/home/hj/feedback-4175/uid5-0070",
+  "checks": [
+    {
+      "name": "native-kernel-build-and-load",
+      "passed": true,
+      "duration_seconds": 0.0005069380058557726
+    },
+    {
+      "name": "empty-sample-contract",
+      "passed": true,
+      "duration_seconds": 3.033599932678044e-05
+    },
+    {
+      "name": "single-sample-and-different-dimensions",
+      "passed": true,
+      "duration_seconds": 2.9616996471304446e-05
+    },
+    {
+      "name": "repeated-vectors-constant-side",
+      "passed": true,
+      "duration_seconds": 0.00040870399971026927
+    },
+    {
+      "name": "uniform-duplicate-rows-preserve-dcor",
+      "passed": true,
+      "duration_seconds": 0.0007962929958011955
+    },
+    {
+      "name": "perfect-affine-distance-correlation-one",
+      "passed": true,
+      "duration_seconds": 0.00026068300212500617
+    },
+    {
+      "name": "known-nonlinear-parabola-high-precision",
+      "passed": true,
+      "duration_seconds": 0.01203636999707669
+    },
+    {
+      "name": "invariant:high_precision_reference_parity",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:dimension_identity",
+      "passed": true,
+      "expected": "x2_y1",
+      "actual": "x2_y1",
+      "absolute_error": null,
+      "tolerance": null,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:coordinate_rotation_invariance",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:rotated_high_precision_parity",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:uniform_scale_invariance_x1e-09",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638837,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:uniform_scale_invariance_x1e-06",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:uniform_scale_invariance_x0.37",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:uniform_scale_invariance_x7.3",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:uniform_scale_invariance_x1e+06",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:uniform_scale_invariance_x1e+09",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638837,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:paired_row_permutation_invariance",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:out_of_order_shard_merge_parity",
+      "passed": true,
+      "expected": 0.6767762497638838,
+      "actual": 0.6767762497638838,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "invariant:all_shard_tail_samples_retained",
+      "passed": true,
+      "expected": 32,
+      "actual": 32,
+      "absolute_error": null,
+      "tolerance": null,
+      "first_inconsistent_sample": null,
+      "detail": {}
+    },
+    {
+      "name": "random-high-precision-parity-n24-x1-y1",
+      "passed": true,
+      "actual": 0.24018166353731024,
+      "reference": 0.24018166353731027,
+      "error": 2.7755575615628914e-17,
+      "duration_seconds": 0.006680474994936958
+    },
+    {
+      "name": "random-high-precision-parity-n28-x2-y3",
+      "passed": true,
+      "actual": 0.4950032946378246,
+      "reference": 0.4950032946378246,
+      "error": 0.0,
+      "duration_seconds": 0.011668642997392453
+    },
+    {
+      "name": "random-high-precision-parity-n32-x3-y2",
+      "passed": true,
+      "actual": 0.4146331743921106,
+      "reference": 0.41463317439211056,
+      "error": 5.551115123125783e-17,
+      "duration_seconds": 0.015203652998025063
+    },
+    {
+      "name": "random-high-precision-parity-n20-x5-y4",
+      "passed": true,
+      "actual": 0.6997411166031281,
+      "reference": 0.6997411166031281,
+      "error": 0.0,
+      "duration_seconds": 0.00778274200274609
+    },
+    {
+      "name": "out-of-order-shards-empty-and-single-sample-tail",
+      "passed": true,
+      "duration_seconds": 0.0007951340012368746
+    },
+    {
+      "name": "different-shard-dimensions-are-not-merged",
+      "passed": true,
+      "duration_seconds": 2.576699625933543e-05
+    },
+    {
+      "name": "first-inconsistent-row-index",
+      "passed": true,
+      "duration_seconds": 6.418995326384902e-06
+    },
+    {
+      "name": "first-inconsistent-sample-detection",
+      "passed": true,
+      "duration_seconds": 3.766600275412202e-05
+    },
+    {
+      "name": "no-distance-matrix-and-workspace-under-25-percent",
+      "passed": true,
+      "duration_seconds": 0.005630932995700277
+    },
+    {
+      "name": "performance-300k-pairs-per-second-and-memory-gate",
+      "passed": true,
+      "median_pairs_per_second": 33378330.28826601,
+      "best_pairs_per_second": 33742780.84129394,
+      "required": 300000,
+      "workspace_ratio": 0.0009794235229492188,
+      "report": "/home/hj/feedback-4175/uid5-0070/artifacts/benchmark-report.json",
+      "duration_seconds": 6.688998837489635e-06
+    },
+    {
+      "name": "cli-compute-json-contract",
+      "passed": true,
+      "duration_seconds": 0.039146938994235825
+    },
+    {
+      "name": "cli-validation-error-json",
+      "passed": true,
+      "duration_seconds": 0.03378002699901117
+    }
+  ],
+  "benchmark_summary": {
+    "n": 2048,
+    "x_dimension": 16,
+    "y_dimension": 8,
+    "kernel_median_pairs_per_second": 33378330.28826601,
+    "kernel_best_pairs_per_second": 33742780.84129394,
+    "end_to_end_median_pairs_per_second": 31440452.202384353,
+    "workspace_ratio": 0.0009794235229492188,
+    "passed": true,
+    "benchmark_report": "/home/hj/feedback-4175/uid5-0070/artifacts/benchmark-report.json"
+  }
+}

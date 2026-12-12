@@ -1,0 +1,38 @@
+Built /home/hj/feedback-4175/uid5-0070/dcor_audit/native/libdcor_audit.so
+test_cli_compute (test_distance_correlation.DistanceCorrelationTests.test_cli_compute) ... ok
+test_edge_contracts (test_distance_correlation.DistanceCorrelationTests.test_edge_contracts) ... ok
+test_invariant_suite_reports_all_checks (test_distance_correlation.DistanceCorrelationTests.test_invariant_suite_reports_all_checks) ... ok
+test_known_nonlinear_matches_high_precision (test_distance_correlation.DistanceCorrelationTests.test_known_nonlinear_matches_high_precision) ... ok
+test_native_and_python_kernels_agree (test_distance_correlation.DistanceCorrelationTests.test_native_and_python_kernels_agree) ... ok
+test_ragged_dimension_reports_first_sample (test_distance_correlation.DistanceCorrelationTests.test_ragged_dimension_reports_first_sample) ... ok
+test_repeated_rows_and_duplicate_vectors (test_distance_correlation.DistanceCorrelationTests.test_repeated_rows_and_duplicate_vectors) ... ok
+test_result_is_json_serializable (test_distance_correlation.DistanceCorrelationTests.test_result_is_json_serializable) ... ok
+test_rotation_scale_and_permutation_invariance (test_distance_correlation.DistanceCorrelationTests.test_rotation_scale_and_permutation_invariance) ... ok
+test_shuffled_shards_keep_tail_and_reject_dimension_merge (test_distance_correlation.DistanceCorrelationTests.test_shuffled_shards_keep_tail_and_reject_dimension_merge) ... ok
+test_small_benchmark_exceeds_300k_pairs_per_second (test_performance_contract.PerformanceContractTests.test_small_benchmark_exceeds_300k_pairs_per_second) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.096s
+
+OK
+Acceptance checks: 32/32 passed; elapsed 0.89s
+Benchmark median 33378330 pairs/s (gate 300000), workspace ratio 0.000979 (gate < 0.25)
+Report written to /home/hj/feedback-4175/uid5-0070/artifacts/acceptance-report.json
+{
+  "passed": true,
+  "kernel_median_pairs_per_second": 33405081.347295567,
+  "end_to_end_median_pairs_per_second": 30765628.267617006,
+  "workspace_ratio": 0.0009794235229492188,
+  "report": "artifacts/benchmark-report.json"
+}
+{
+  "distance_correlation": 0.6767762497638838,
+  "high_precision_reference": 0.6767762497638838,
+  "rotated_distance_correlation": 0.6767762497638838,
+  "sharded_distance_correlation": 0.6767762497638838,
+  "valid_sample_count": 32,
+  "dimension_identity": "x2_y1",
+  "zero_dependence": false,
+  "first_inconsistent_sample": null,
+  "workspace_ratio": 0.07421875
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "dcor-benchmark-v1",
+  "passed": true,
+  "passed_speed_gate": true,
+  "passed_workspace_gate": true,
+  "required_pairs_per_second": 300000,
+  "workspace_ratio_limit": 0.25,
+  "config": {
+    "n": 2048,
+    "x_dimension": 16,
+    "y_dimension": 8,
+    "repeats": 7,
+    "warmup": 1,
+    "threads": 1,
+    "seed": 50070,
+    "pair_counting": "unordered_sample_pairs",
+    "unordered_sample_pairs": 2096128,
+    "ordered_pair_scans_per_two_passes": 8388608
+  },
+  "kernel": {
+    "times_seconds": [
+      0.06264456100325333,
+      0.06248478899942711,
+      0.06302011100342497,
+      0.062748776996159,
+      0.06788028399751056,
+      0.0639366510004038,
+      0.062423064999165945
+    ],
+    "median_seconds": 0.062748776996159,
+    "best_seconds": 0.062423064999165945,
+    "median_pairs_per_second": 33405081.347295567,
+    "best_pairs_per_second": 33579382.87759512,
+    "median_distance_vector_evaluations_per_second": 267371203.12363976,
+    "result_value": 0.14518538123053867,
+    "status_code": 0,
+    "backend": "cpp-streaming-long-accum"
+  },
+  "end_to_end": {
+    "times_seconds": [
+      0.0681321369993384,
+      0.07910456199897453,
+      0.06678136700065807
+    ],
+    "median_seconds": 0.0681321369993384,
+    "best_seconds": 0.06678136700065807,
+    "median_pairs_per_second": 30765628.267617006,
+    "result_value": 0.14518538123053867,
+    "workspace_ratio_to_n_squared": 0.0009794235229492188,
+    "distance_matrix_allocated": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "cpu_count": 16
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "distance_correlation": 0.6767762497638838,
+  "high_precision_reference": 0.6767762497638838,
+  "rotated_distance_correlation": 0.6767762497638838,
+  "sharded_distance_correlation": 0.6767762497638838,
+  "valid_sample_count": 32,
+  "dimension_identity": "x2_y1",
+  "zero_dependence": false,
+  "first_inconsistent_sample": null,
+  "workspace_ratio": 0.07421875
+}

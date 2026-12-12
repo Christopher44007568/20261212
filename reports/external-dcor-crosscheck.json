@@ -1,0 +1,40 @@
+{
+  "schema": "dcor-external-reference-crosscheck/v1",
+  "generated_at": "2026-12-12T00:07:17.027413+00:00",
+  "external_package": "dcor 0.7",
+  "external_source": "temporary /tmp/dcor-ref target; not a runtime dependency",
+  "cases": [
+    {
+      "case": "random-n20-x2-y1",
+      "ours": 0.40295063566869815,
+      "dcor": 0.4029506356686976,
+      "abs_error": 5.551115123125783e-16
+    },
+    {
+      "case": "random-n32-x3-y2",
+      "ours": 0.46344661409792864,
+      "dcor": 0.46344661409792887,
+      "abs_error": 2.220446049250313e-16
+    },
+    {
+      "case": "random-n48-x4-y3",
+      "ours": 0.43024472866065305,
+      "dcor": 0.4302447286606553,
+      "abs_error": 2.220446049250313e-15
+    },
+    {
+      "case": "nonlinear-parabola",
+      "ours": 0.6767762497638838,
+      "dcor": 0.6767762497638832,
+      "abs_error": 6.661338147750939e-16
+    },
+    {
+      "case": "rotated-parabola",
+      "ours": 0.6767762497638838,
+      "dcor": 0.6767762497638828,
+      "abs_error": 9.992007221626409e-16
+    }
+  ],
+  "max_abs_error": 2.220446049250313e-15,
+  "passed": true
+}
