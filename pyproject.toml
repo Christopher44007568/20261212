@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tt-train-reconstruct"
+version = "0.1.0"
+description = "Identity-safe Tensor Train reconstruction for unevenly sharded training tensors"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+tt-reconstruct = "tt_reconstruct.__main__:main"
+
+[tool.setuptools]
+packages = ["tt_reconstruct"]
+
+[tool.setuptools.package-data]
+tt_reconstruct = ["native/*.c", "native/*.so"]
