@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-lag-audit"
+version = "1.0.0"
+description = "Timestamp-identity-aware cross-correlation lag scan with per-lag overlap counts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task 5-0071" }]
+keywords = ["cross-correlation", "lag-scan", "time-series", "sharding", "audit"]
+dependencies = []
+
+[project.scripts]
+cross-lag-audit = "cross_lag_audit.cli:main"
+
+[tool.setuptools]
+packages = ["cross_lag_audit"]
+
+[tool.setuptools.package-data]
+cross_lag_audit = ["native/*.so", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

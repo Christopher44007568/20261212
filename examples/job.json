@@ -1,0 +1,16 @@
+{
+  "left": {
+    "times": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "values": [0.0, 0.1, 0.4, 0.9, 1.6, 2.5, 3.6, 4.9, 6.4, 8.1]
+  },
+  "right": {
+    "times": [0, 2, 4, 6, 8],
+    "values": [0.0, 0.0, 0.0, 0.4, 1.6]
+  },
+  "lag_min": -4,
+  "lag_max": 10,
+  "tick_seconds": 1,
+  "alignment": "time",
+  "duplicate_policy": "ordered_occurrence",
+  "backend": "native"
+}

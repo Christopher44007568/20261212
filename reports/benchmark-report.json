@@ -1,0 +1,80 @@
+{
+  "task": "cross-lag-audit-performance",
+  "gate_aligned_pairs_per_second": 2000000.0,
+  "planned_pairs": 4000000,
+  "rounds": 5,
+  "workload": {
+    "left_count": 246316,
+    "right_count": 61539,
+    "left_sampling_scale_seconds": 1,
+    "right_sampling_scale_seconds": 4,
+    "expected_best_lag": 12,
+    "lag_count": 65,
+    "target_aligned_pairs": 4000000,
+    "theoretical_aligned_pairs": 4000035,
+    "right_time_origin_ticks": 32
+  },
+  "rounds_detail": [
+    {
+      "round": 1,
+      "elapsed_seconds": 1.2468925430002855,
+      "aligned_pairs": 4000035,
+      "throughput_aligned_pairs_per_second": 3208002.9850648358,
+      "best_lag": 12,
+      "best_coefficient": 1.0,
+      "backend": "cpp17-long-double-welford",
+      "lag_count": 65,
+      "passed_expected_best": true
+    },
+    {
+      "round": 2,
+      "elapsed_seconds": 1.3540770319959847,
+      "aligned_pairs": 4000035,
+      "throughput_aligned_pairs_per_second": 2954067.5349198757,
+      "best_lag": 12,
+      "best_coefficient": 1.0,
+      "backend": "cpp17-long-double-welford",
+      "lag_count": 65,
+      "passed_expected_best": true
+    },
+    {
+      "round": 3,
+      "elapsed_seconds": 1.4059923570021056,
+      "aligned_pairs": 4000035,
+      "throughput_aligned_pairs_per_second": 2844990.5720177465,
+      "best_lag": 12,
+      "best_coefficient": 1.0,
+      "backend": "cpp17-long-double-welford",
+      "lag_count": 65,
+      "passed_expected_best": true
+    },
+    {
+      "round": 4,
+      "elapsed_seconds": 1.601829152998107,
+      "aligned_pairs": 4000035,
+      "throughput_aligned_pairs_per_second": 2497167.0621134755,
+      "best_lag": 12,
+      "best_coefficient": 1.0,
+      "backend": "cpp17-long-double-welford",
+      "lag_count": 65,
+      "passed_expected_best": true
+    },
+    {
+      "round": 5,
+      "elapsed_seconds": 1.2977742079965537,
+      "aligned_pairs": 4000035,
+      "throughput_aligned_pairs_per_second": 3082227.228244177,
+      "best_lag": 12,
+      "best_coefficient": 1.0,
+      "backend": "cpp17-long-double-welford",
+      "lag_count": 65,
+      "passed_expected_best": true
+    }
+  ],
+  "median_throughput_aligned_pairs_per_second": 2954067.5349198757,
+  "minimum_throughput_aligned_pairs_per_second": 2497167.0621134755,
+  "state_growth": "O(lag_count)",
+  "active_lag_count": 65,
+  "cpu_count": 16,
+  "passed": true
+}

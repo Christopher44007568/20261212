@@ -1,0 +1,17 @@
+
+test_cli_scan_job_and_empty_stdin (test_cross_lag.CliTests.test_cli_scan_job_and_empty_stdin) ... ok
+test_empty_single_and_constant_columns (test_cross_lag.HandComputedTests.test_empty_single_and_constant_columns) ... ok
+test_index_lag_uses_independent_overlap (test_cross_lag.HandComputedTests.test_index_lag_uses_independent_overlap) ... ok
+test_repeated_time_points_have_deterministic_policies (test_cross_lag.HandComputedTests.test_repeated_time_points_have_deterministic_policies) ... ok
+test_timestamp_scale_uses_common_tick_identity (test_cross_lag.HandComputedTests.test_timestamp_scale_uses_common_tick_identity) ... ok
+test_long_lag_does_not_borrow_short_denominator (test_cross_lag.InvariantAndBoundsTests.test_long_lag_does_not_borrow_short_denominator) ... ok
+test_report_state_count_follows_active_lags (test_cross_lag.InvariantAndBoundsTests.test_report_state_count_follows_active_lags) ... ok
+test_timestamp_record_permutation_is_identity_order_invariant (test_cross_lag.InvariantAndBoundsTests.test_timestamp_record_permutation_is_identity_order_invariant) ... ok
+test_uniform_scale_and_shift_preserve_order_and_counts (test_cross_lag.InvariantAndBoundsTests.test_uniform_scale_and_shift_preserve_order_and_counts) ... ok
+test_random_cases_match_high_precision_reference (test_cross_lag.ReferenceParityTests.test_random_cases_match_high_precision_reference) ... ok
+test_shard_order_and_chunking_match_whole_scan (test_cross_lag.ShardMergeTests.test_shard_order_and_chunking_match_whole_scan) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.293s
+
+OK

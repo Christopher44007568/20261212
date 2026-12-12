@@ -1,0 +1,1733 @@
+Built /home/hj/feedback-4175/uid5-0071/cross_lag_audit/native/libcross_lag.so
+test_cli_scan_job_and_empty_stdin (test_cross_lag.CliTests.test_cli_scan_job_and_empty_stdin) ... ok
+test_empty_single_and_constant_columns (test_cross_lag.HandComputedTests.test_empty_single_and_constant_columns) ... ok
+test_index_lag_uses_independent_overlap (test_cross_lag.HandComputedTests.test_index_lag_uses_independent_overlap) ... ok
+test_repeated_time_points_have_deterministic_policies (test_cross_lag.HandComputedTests.test_repeated_time_points_have_deterministic_policies) ... ok
+test_timestamp_scale_uses_common_tick_identity (test_cross_lag.HandComputedTests.test_timestamp_scale_uses_common_tick_identity) ... ok
+test_long_lag_does_not_borrow_short_denominator (test_cross_lag.InvariantAndBoundsTests.test_long_lag_does_not_borrow_short_denominator) ... ok
+test_report_state_count_follows_active_lags (test_cross_lag.InvariantAndBoundsTests.test_report_state_count_follows_active_lags) ... ok
+test_timestamp_record_permutation_is_identity_order_invariant (test_cross_lag.InvariantAndBoundsTests.test_timestamp_record_permutation_is_identity_order_invariant) ... ok
+test_uniform_scale_and_shift_preserve_order_and_counts (test_cross_lag.InvariantAndBoundsTests.test_uniform_scale_and_shift_preserve_order_and_counts) ... ok
+test_random_cases_match_high_precision_reference (test_cross_lag.ReferenceParityTests.test_random_cases_match_high_precision_reference) ... ok
+test_shard_order_and_chunking_match_whole_scan (test_cross_lag.ShardMergeTests.test_shard_order_and_chunking_match_whole_scan) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.293s
+
+OK
+{
+  "passed": true,
+  "unit_tests_passed": true,
+  "median_rps": 2954067.5349198757,
+  "report": "/home/hj/feedback-4175/uid5-0071/reports/acceptance-report.json"
+}
+{
+  "schema": "cross-lag-audit-result/v1",
+  "status": "ok",
+  "time_mode": "timestamp",
+  "lag_unit": "common_tick",
+  "tick_seconds": 1.0,
+  "grid_origin_seconds": 0.0,
+  "lag_min": -8,
+  "lag_max": 24,
+  "duplicate_policy": "ordered_occurrence",
+  "backend": "cpp17-long-double-welford",
+  "lags": [
+    {
+      "lag": -8,
+      "lag_seconds": -8.0,
+      "coefficient": 0.3276516090166886,
+      "correlation": 0.3276516090166886,
+      "effective_overlap_count": 5,
+      "overlap_count": 5,
+      "matched_time_point_count": 5,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.5904104966875846,
+        "significant": false,
+        "t_statistic": 0.6006668774954895,
+        "degrees_of_freedom": 3,
+        "confidence_interval_95": {
+          "lower": -0.7801323736386698,
+          "upper": 0.938593241689178,
+          "method": "fisher_z"
+        },
+        "score": 0.2411723336987312
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 20,
+          "index_end": 36,
+          "index_count": 17,
+          "time_tick_start": 20,
+          "time_tick_end": 36,
+          "time_seconds_start": 20.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 4,
+          "index_count": 5,
+          "time_tick_start": 12,
+          "time_tick_end": 28,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 28.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -7,
+      "lag_seconds": -7.0,
+      "coefficient": 0.6141532678699823,
+      "correlation": 0.6141532678699823,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.19459456389294227,
+        "significant": false,
+        "t_statistic": 1.5564205798794168,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": -0.3935746955624255,
+          "upper": 0.9514766762476612,
+          "method": "fisher_z"
+        },
+        "score": 0.44986761119311197
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 19,
+          "index_end": 39,
+          "index_count": 21,
+          "time_tick_start": 19,
+          "time_tick_end": 39,
+          "time_seconds_start": 19.0,
+          "time_seconds_end": 39.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 5,
+          "index_count": 6,
+          "time_tick_start": 12,
+          "time_tick_end": 32,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 32.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -6,
+      "lag_seconds": -6.0,
+      "coefficient": 0.8032917464512275,
+      "correlation": 0.8032917464512275,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.05423547746399135,
+        "significant": false,
+        "t_statistic": 2.6974848341282125,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": -0.023757594187642492,
+          "upper": 0.9775609950195793,
+          "method": "fisher_z"
+        },
+        "score": 0.5487168806961709
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 18,
+          "index_end": 38,
+          "index_count": 21,
+          "time_tick_start": 18,
+          "time_tick_end": 38,
+          "time_seconds_start": 18.0,
+          "time_seconds_end": 38.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 5,
+          "index_count": 6,
+          "time_tick_start": 12,
+          "time_tick_end": 32,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 32.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -5,
+      "lag_seconds": -5.0,
+      "coefficient": 0.8946611053550804,
+      "correlation": 0.8946611053550804,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.016059989009059986,
+        "significant": true,
+        "t_statistic": 4.005238706433518,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": 0.30336409946666204,
+          "upper": 0.9884999449273068,
+          "method": "fisher_z"
+        },
+        "score": 0.5875803349038061
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 17,
+          "index_end": 37,
+          "index_count": 21,
+          "time_tick_start": 17,
+          "time_tick_end": 37,
+          "time_seconds_start": 17.0,
+          "time_seconds_end": 37.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 5,
+          "index_count": 6,
+          "time_tick_start": 12,
+          "time_tick_end": 32,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 32.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -4,
+      "lag_seconds": -4.0,
+      "coefficient": 0.8695311580781034,
+      "correlation": 0.8695311580781034,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.024422750010926635,
+        "significant": true,
+        "t_statistic": 3.521238056147895,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": 0.1969606206523589,
+          "upper": 0.985586151439858,
+          "method": "fisher_z"
+        },
+        "score": 0.5775325224201531
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 16,
+          "index_end": 36,
+          "index_count": 21,
+          "time_tick_start": 16,
+          "time_tick_end": 36,
+          "time_seconds_start": 16.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 5,
+          "index_count": 6,
+          "time_tick_start": 12,
+          "time_tick_end": 32,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 32.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -3,
+      "lag_seconds": -3.0,
+      "coefficient": 0.7151545874514186,
+      "correlation": 0.7151545874514186,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.07083889811873176,
+        "significant": false,
+        "t_statistic": 2.287855976657069,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": -0.08214056815824762,
+          "upper": 0.9542815447554557,
+          "method": "fisher_z"
+        },
+        "score": 0.521294706799806
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 15,
+          "index_end": 39,
+          "index_count": 25,
+          "time_tick_start": 15,
+          "time_tick_end": 39,
+          "time_seconds_start": 15.0,
+          "time_seconds_end": 39.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 6,
+          "index_count": 7,
+          "time_tick_start": 12,
+          "time_tick_end": 36,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -2,
+      "lag_seconds": -2.0,
+      "coefficient": 0.47790437484890996,
+      "correlation": 0.47790437484890996,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.27806686161989014,
+        "significant": false,
+        "t_statistic": 1.216543979841438,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": -0.42985367123428436,
+          "upper": 0.9051928442389733,
+          "method": "fisher_z"
+        },
+        "score": 0.38795125396870594
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 14,
+          "index_end": 38,
+          "index_count": 25,
+          "time_tick_start": 14,
+          "time_tick_end": 38,
+          "time_seconds_start": 14.0,
+          "time_seconds_end": 38.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 6,
+          "index_count": 7,
+          "time_tick_start": 12,
+          "time_tick_end": 36,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": -1,
+      "lag_seconds": -1.0,
+      "coefficient": 0.18832842854772702,
+      "correlation": 0.18832842854772702,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.6859232210045424,
+        "significant": false,
+        "t_statistic": 0.42878785281155907,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": -0.6580567732542516,
+          "upper": 0.8244597945362628,
+          "method": "fisher_z"
+        },
+        "score": 0.17872156226295538
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 13,
+          "index_end": 37,
+          "index_count": 25,
+          "time_tick_start": 13,
+          "time_tick_end": 37,
+          "time_seconds_start": 13.0,
+          "time_seconds_end": 37.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 6,
+          "index_count": 7,
+          "time_tick_start": 12,
+          "time_tick_end": 36,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 0,
+      "lag_seconds": 0.0,
+      "coefficient": -0.1279525710624235,
+      "correlation": -0.1279525710624235,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.7845547334579157,
+        "significant": false,
+        "t_statistic": 0.2884818848174072,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": -0.803581048878833,
+          "upper": 0.6917606330341062,
+          "method": "fisher_z"
+        },
+        "score": 0.13101935128135234
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 12,
+          "index_end": 36,
+          "index_count": 25,
+          "time_tick_start": 12,
+          "time_tick_end": 36,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 6,
+          "index_count": 7,
+          "time_tick_start": 12,
+          "time_tick_end": 36,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 1,
+      "lag_seconds": 1.0,
+      "coefficient": -0.4844765240537852,
+      "correlation": -0.4844765240537852,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.22374131866943814,
+        "significant": false,
+        "t_statistic": 1.3565552057718184,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.8865004299625046,
+          "upper": 0.3343388483354867,
+          "method": "fisher_z"
+        },
+        "score": 0.41022056161530407
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 11,
+          "index_end": 39,
+          "index_count": 29,
+          "time_tick_start": 11,
+          "time_tick_end": 39,
+          "time_seconds_start": 11.0,
+          "time_seconds_end": 39.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 2,
+      "lag_seconds": 2.0,
+      "coefficient": -0.6753396759050144,
+      "correlation": -0.6753396759050144,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.06607274656589783,
+        "significant": false,
+        "t_statistic": 2.2430132779793577,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.9350353009150005,
+          "upper": 0.055968123666164916,
+          "method": "fisher_z"
+        },
+        "score": 0.5147800788017349
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 10,
+          "index_end": 38,
+          "index_count": 29,
+          "time_tick_start": 10,
+          "time_tick_end": 38,
+          "time_seconds_start": 10.0,
+          "time_seconds_end": 38.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 3,
+      "lag_seconds": 3.0,
+      "coefficient": -0.7452672551619786,
+      "correlation": -0.7452672551619786,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "medium",
+      "confidence": {
+        "confidence_status": "medium",
+        "confidence_level": "medium",
+        "state": "significant",
+        "p_value": 0.03383066296334242,
+        "significant": true,
+        "t_statistic": 2.737879357188663,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.9506746838867715,
+          "upper": -0.08549227636641721,
+          "method": "fisher_z"
+        },
+        "score": 0.5454309776595908
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 9,
+          "index_end": 37,
+          "index_count": 29,
+          "time_tick_start": 9,
+          "time_tick_end": 37,
+          "time_seconds_start": 9.0,
+          "time_seconds_end": 37.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 4,
+      "lag_seconds": 4.0,
+      "coefficient": -0.6810027900681312,
+      "correlation": -0.6810027900681312,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.06297545651086417,
+        "significant": false,
+        "t_statistic": 2.2779640031773463,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.9363406204930067,
+          "upper": 0.04550936493185591,
+          "method": "fisher_z"
+        },
+        "score": 0.51740820006718
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 8,
+          "index_end": 36,
+          "index_count": 29,
+          "time_tick_start": 8,
+          "time_tick_end": 36,
+          "time_seconds_start": 8.0,
+          "time_seconds_end": 36.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 5,
+      "lag_seconds": 5.0,
+      "coefficient": -0.5010466347601473,
+      "correlation": -0.5010466347601473,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.2059289182271492,
+        "significant": false,
+        "t_statistic": 1.4181648081129945,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.8910965429320712,
+          "upper": 0.3147597924441722,
+          "method": "fisher_z"
+        },
+        "score": 0.42053531495989943
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 7,
+          "index_end": 35,
+          "index_count": 29,
+          "time_tick_start": 7,
+          "time_tick_end": 35,
+          "time_seconds_start": 7.0,
+          "time_seconds_end": 35.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 6,
+      "lag_seconds": 6.0,
+      "coefficient": -0.24891653881609657,
+      "correlation": -0.24891653881609657,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.5522015585192999,
+        "significant": false,
+        "t_statistic": 0.6295331016628435,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.8112860444186163,
+          "upper": 0.5527031444808482,
+          "method": "fisher_z"
+        },
+        "score": 0.24101449408903902
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 6,
+          "index_end": 34,
+          "index_count": 29,
+          "time_tick_start": 6,
+          "time_tick_end": 34,
+          "time_seconds_start": 6.0,
+          "time_seconds_end": 34.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 7,
+      "lag_seconds": 7.0,
+      "coefficient": 0.030537671661829885,
+      "correlation": 0.030537671661829885,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.9427774530340491,
+        "significant": false,
+        "t_statistic": 0.07483661606347038,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.6889610583730811,
+          "upper": 0.7197228336865633,
+          "method": "fisher_z"
+        },
+        "score": 0.05832806558833422
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 5,
+          "index_end": 33,
+          "index_count": 29,
+          "time_tick_start": 5,
+          "time_tick_end": 33,
+          "time_seconds_start": 5.0,
+          "time_seconds_end": 33.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 8,
+      "lag_seconds": 8.0,
+      "coefficient": 0.30640105624167574,
+      "correlation": 0.30640105624167574,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.4604420950053686,
+        "significant": false,
+        "t_statistic": 0.7884486434506671,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.5079431660599575,
+          "upper": 0.8315351310910306,
+          "method": "fisher_z"
+        },
+        "score": 0.28578768837089213
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 4,
+          "index_end": 32,
+          "index_count": 29,
+          "time_tick_start": 4,
+          "time_tick_end": 32,
+          "time_seconds_start": 4.0,
+          "time_seconds_end": 32.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 9,
+      "lag_seconds": 9.0,
+      "coefficient": 0.560423243509535,
+      "correlation": 0.560423243509535,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "not_significant",
+        "p_value": 0.1484939246560854,
+        "significant": false,
+        "t_statistic": 1.6574987098569296,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": -0.2383957724041037,
+          "upper": 0.906934180206975,
+          "method": "fisher_z"
+        },
+        "score": 0.4555787956560348
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 3,
+          "index_end": 31,
+          "index_count": 29,
+          "time_tick_start": 3,
+          "time_tick_end": 31,
+          "time_seconds_start": 3.0,
+          "time_seconds_end": 31.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 10,
+      "lag_seconds": 10.0,
+      "coefficient": 0.777807181589924,
+      "correlation": 0.777807181589924,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "medium",
+      "confidence": {
+        "confidence_status": "medium",
+        "confidence_level": "medium",
+        "state": "significant",
+        "p_value": 0.02305698590917525,
+        "significant": true,
+        "t_statistic": 3.0313789944160185,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": 0.16183712954854076,
+          "upper": 0.957612835987116,
+          "method": "fisher_z"
+        },
+        "score": 0.5584250587042245
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 2,
+          "index_end": 30,
+          "index_count": 29,
+          "time_tick_start": 2,
+          "time_tick_end": 30,
+          "time_seconds_start": 2.0,
+          "time_seconds_end": 30.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 11,
+      "lag_seconds": 11.0,
+      "coefficient": 0.9366365509246977,
+      "correlation": 0.9366365509246977,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "medium",
+      "confidence": {
+        "confidence_status": "medium",
+        "confidence_level": "medium",
+        "state": "significant",
+        "p_value": 0.0006061577108347315,
+        "significant": true,
+        "t_statistic": 6.549426307993052,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": 0.6822909420124804,
+          "upper": 0.9887272957157694,
+          "method": "fisher_z"
+        },
+        "score": 0.6128091179641588
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 1,
+          "index_end": 29,
+          "index_count": 29,
+          "time_tick_start": 1,
+          "time_tick_end": 29,
+          "time_seconds_start": 1.0,
+          "time_seconds_end": 29.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 12,
+      "lag_seconds": 12.0,
+      "coefficient": 1.0,
+      "correlation": 1.0,
+      "effective_overlap_count": 8,
+      "overlap_count": 8,
+      "matched_time_point_count": 8,
+      "state": "ok",
+      "confidence_status": "medium",
+      "confidence": {
+        "confidence_status": "medium",
+        "confidence_level": "medium",
+        "state": "significant",
+        "p_value": 0.0,
+        "significant": true,
+        "t_statistic": null,
+        "degrees_of_freedom": 6,
+        "confidence_interval_95": {
+          "lower": 0.999999999994228,
+          "upper": 0.9999999999998268,
+          "method": "fisher_z"
+        },
+        "score": 0.6319999999999999
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 0,
+          "index_end": 28,
+          "index_count": 29,
+          "time_tick_start": 0,
+          "time_tick_end": 28,
+          "time_seconds_start": 0.0,
+          "time_seconds_end": 28.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 0,
+          "index_end": 7,
+          "index_count": 8,
+          "time_tick_start": 12,
+          "time_tick_end": 40,
+          "time_seconds_start": 12.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 13,
+      "lag_seconds": 13.0,
+      "coefficient": 0.9492593805576983,
+      "correlation": 0.9492593805576983,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.0010837639636537238,
+        "significant": true,
+        "t_statistic": 6.749276196160329,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": 0.6880572801978283,
+          "upper": 0.9926932367549236,
+          "method": "fisher_z"
+        },
+        "score": 0.6124526849782134
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 3,
+          "index_end": 27,
+          "index_count": 25,
+          "time_tick_start": 3,
+          "time_tick_end": 27,
+          "time_seconds_start": 3.0,
+          "time_seconds_end": 27.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 1,
+          "index_end": 7,
+          "index_count": 7,
+          "time_tick_start": 16,
+          "time_tick_end": 40,
+          "time_seconds_start": 16.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 14,
+      "lag_seconds": 14.0,
+      "coefficient": 0.7652120801101073,
+      "correlation": 0.7652120801101073,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.04499994127614797,
+        "significant": true,
+        "t_statistic": 2.657850201328804,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": 0.02868188015908956,
+          "upper": 0.9632171269480373,
+          "method": "fisher_z"
+        },
+        "score": 0.5440636416501878
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 2,
+          "index_end": 26,
+          "index_count": 25,
+          "time_tick_start": 2,
+          "time_tick_end": 26,
+          "time_seconds_start": 2.0,
+          "time_seconds_end": 26.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 1,
+          "index_end": 7,
+          "index_count": 7,
+          "time_tick_start": 16,
+          "time_tick_end": 40,
+          "time_seconds_start": 16.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 15,
+      "lag_seconds": 15.0,
+      "coefficient": 0.409170542757279,
+      "correlation": 0.409170542757279,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.3620272342704627,
+        "significant": false,
+        "t_statistic": 1.002712696996353,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": -0.49704014722303674,
+          "upper": 0.8884662587352146,
+          "method": "fisher_z"
+        },
+        "score": 0.34214299254604486
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 1,
+          "index_end": 25,
+          "index_count": 25,
+          "time_tick_start": 1,
+          "time_tick_end": 25,
+          "time_seconds_start": 1.0,
+          "time_seconds_end": 25.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 1,
+          "index_end": 7,
+          "index_count": 7,
+          "time_tick_start": 16,
+          "time_tick_end": 40,
+          "time_seconds_start": 16.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 16,
+      "lag_seconds": 16.0,
+      "coefficient": -0.05957923186635582,
+      "correlation": -0.05957923186635582,
+      "effective_overlap_count": 7,
+      "overlap_count": 7,
+      "matched_time_point_count": 7,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.8990345751298118,
+        "significant": false,
+        "t_statistic": 0.13346029407194,
+        "degrees_of_freedom": 5,
+        "confidence_interval_95": {
+          "lower": -0.7777426542247724,
+          "upper": 0.7260544911446659,
+          "method": "fisher_z"
+        },
+        "score": 0.07616339702096321
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 0,
+          "index_end": 24,
+          "index_count": 25,
+          "time_tick_start": 0,
+          "time_tick_end": 24,
+          "time_seconds_start": 0.0,
+          "time_seconds_end": 24.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 1,
+          "index_end": 7,
+          "index_count": 7,
+          "time_tick_start": 16,
+          "time_tick_end": 40,
+          "time_seconds_start": 16.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 17,
+      "lag_seconds": 17.0,
+      "coefficient": -0.3168618496937187,
+      "correlation": -0.3168618496937187,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.5406139171540703,
+        "significant": false,
+        "t_statistic": 0.6681524588494636,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": -0.8976022017040189,
+          "upper": 0.6659504593166299,
+          "method": "fisher_z"
+        },
+        "score": 0.25687437976189453
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 3,
+          "index_end": 23,
+          "index_count": 21,
+          "time_tick_start": 3,
+          "time_tick_end": 23,
+          "time_seconds_start": 3.0,
+          "time_seconds_end": 23.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 2,
+          "index_end": 7,
+          "index_count": 6,
+          "time_tick_start": 20,
+          "time_tick_end": 40,
+          "time_seconds_start": 20.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 18,
+      "lag_seconds": 18.0,
+      "coefficient": -0.6475076736090292,
+      "correlation": -0.6475076736090292,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.16447752639396584,
+        "significant": false,
+        "t_statistic": 1.6993637846531622,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": -0.9564578532353629,
+          "upper": 0.34573423133161124,
+          "method": "fisher_z"
+        },
+        "score": 0.46890904416451895
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 2,
+          "index_end": 22,
+          "index_count": 21,
+          "time_tick_start": 2,
+          "time_tick_end": 22,
+          "time_seconds_start": 2.0,
+          "time_seconds_end": 22.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 2,
+          "index_end": 7,
+          "index_count": 6,
+          "time_tick_start": 20,
+          "time_tick_end": 40,
+          "time_seconds_start": 20.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 19,
+      "lag_seconds": 19.0,
+      "coefficient": -0.869810636995855,
+      "correlation": -0.869810636995855,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.024320598011209615,
+        "significant": true,
+        "t_statistic": 3.525885021958761,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": -0.9856189398592001,
+          "upper": -0.19806282229395875,
+          "method": "fisher_z"
+        },
+        "score": 0.5776470116953937
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 1,
+          "index_end": 21,
+          "index_count": 21,
+          "time_tick_start": 1,
+          "time_tick_end": 21,
+          "time_seconds_start": 1.0,
+          "time_seconds_end": 21.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 2,
+          "index_end": 7,
+          "index_count": 6,
+          "time_tick_start": 20,
+          "time_tick_end": 40,
+          "time_seconds_start": 20.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 20,
+      "lag_seconds": 20.0,
+      "coefficient": -0.9478947361654797,
+      "correlation": -0.9478947361654797,
+      "effective_overlap_count": 6,
+      "overlap_count": 6,
+      "matched_time_point_count": 6,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.004001705963924411,
+        "significant": true,
+        "t_statistic": 5.950679575721348,
+        "degrees_of_freedom": 4,
+        "confidence_interval_95": {
+          "lower": -0.9944504663409028,
+          "upper": -0.5908907101613101,
+          "method": "fisher_z"
+        },
+        "score": 0.6071679090604666
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 0,
+          "index_end": 20,
+          "index_count": 21,
+          "time_tick_start": 0,
+          "time_tick_end": 20,
+          "time_seconds_start": 0.0,
+          "time_seconds_end": 20.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 2,
+          "index_end": 7,
+          "index_count": 6,
+          "time_tick_start": 20,
+          "time_tick_end": 40,
+          "time_seconds_start": 20.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 21,
+      "lag_seconds": 21.0,
+      "coefficient": -0.8661153765351662,
+      "correlation": -0.8661153765351662,
+      "effective_overlap_count": 5,
+      "overlap_count": 5,
+      "matched_time_point_count": 5,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.05761161611770708,
+        "significant": false,
+        "t_statistic": 3.001247282174496,
+        "degrees_of_freedom": 3,
+        "confidence_interval_95": {
+          "lower": -0.9910649523859425,
+          "upper": 0.06847858278071173,
+          "method": "fisher_z"
+        },
+        "score": 0.5625511281252378
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 3,
+          "index_end": 19,
+          "index_count": 17,
+          "time_tick_start": 3,
+          "time_tick_end": 19,
+          "time_seconds_start": 3.0,
+          "time_seconds_end": 19.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 3,
+          "index_end": 7,
+          "index_count": 5,
+          "time_tick_start": 24,
+          "time_tick_end": 40,
+          "time_seconds_start": 24.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 22,
+      "lag_seconds": 22.0,
+      "coefficient": -0.6514529106842435,
+      "correlation": -0.6514529106842435,
+      "effective_overlap_count": 5,
+      "overlap_count": 5,
+      "matched_time_point_count": 5,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.23367016058288617,
+        "significant": false,
+        "t_statistic": 1.4872357918964332,
+        "degrees_of_freedom": 3,
+        "confidence_interval_95": {
+          "lower": -0.9739415376852425,
+          "upper": 0.5427777678190807,
+          "method": "fisher_z"
+        },
+        "score": 0.44533482503040717
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 2,
+          "index_end": 18,
+          "index_count": 17,
+          "time_tick_start": 2,
+          "time_tick_end": 18,
+          "time_seconds_start": 2.0,
+          "time_seconds_end": 18.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 3,
+          "index_end": 7,
+          "index_count": 5,
+          "time_tick_start": 24,
+          "time_tick_end": 40,
+          "time_seconds_start": 24.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 23,
+      "lag_seconds": 23.0,
+      "coefficient": -0.29602466961586504,
+      "correlation": -0.29602466961586504,
+      "effective_overlap_count": 5,
+      "overlap_count": 5,
+      "matched_time_point_count": 5,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.6286692222832293,
+        "significant": false,
+        "t_statistic": 0.5367884691791367,
+        "degrees_of_freedom": 3,
+        "confidence_interval_95": {
+          "lower": -0.9342821671937117,
+          "upper": 0.7934759561873823,
+          "method": "fisher_z"
+        },
+        "score": 0.22020663419979072
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 1,
+          "index_end": 17,
+          "index_count": 17,
+          "time_tick_start": 1,
+          "time_tick_end": 17,
+          "time_seconds_start": 1.0,
+          "time_seconds_end": 17.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 3,
+          "index_end": 7,
+          "index_count": 5,
+          "time_tick_start": 24,
+          "time_tick_end": 40,
+          "time_seconds_start": 24.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    },
+    {
+      "lag": 24,
+      "lag_seconds": 24.0,
+      "coefficient": 0.1310538579739897,
+      "correlation": 0.1310538579739897,
+      "effective_overlap_count": 5,
+      "overlap_count": 5,
+      "matched_time_point_count": 5,
+      "state": "ok",
+      "confidence_status": "low",
+      "confidence": {
+        "confidence_status": "low",
+        "confidence_level": "low",
+        "state": "small_overlap",
+        "p_value": 0.8336159320678875,
+        "significant": false,
+        "t_statistic": 0.228966721268406,
+        "degrees_of_freedom": 3,
+        "confidence_interval_95": {
+          "lower": -0.8494270802535955,
+          "upper": 0.9082987666533694,
+          "method": "fisher_z"
+        },
+        "score": 0.10923137777183065
+      },
+      "sample_range": {
+        "left": {
+          "index_start": 0,
+          "index_end": 16,
+          "index_count": 17,
+          "time_tick_start": 0,
+          "time_tick_end": 16,
+          "time_seconds_start": 0.0,
+          "time_seconds_end": 16.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        },
+        "right": {
+          "index_start": 3,
+          "index_end": 7,
+          "index_count": 5,
+          "time_tick_start": 24,
+          "time_tick_end": 40,
+          "time_seconds_start": 24.0,
+          "time_seconds_end": 40.0,
+          "time_unit": "seconds",
+          "tick_seconds": "1"
+        }
+      }
+    }
+  ],
+  "best_lag": 12,
+  "best_coefficient": 1.0,
+  "best_abs_coefficient": 1.0,
+  "confidence_status": "medium",
+  "best_confidence_status": "medium",
+  "best_selection": {
+    "rule": "max_abs_pearson; within 1e-12 choose largest overlap, then smallest |lag|, then negative lag",
+    "tolerance": 1e-12,
+    "tie_state": "unique",
+    "candidate_count": 33,
+    "equivalent_group_size": 1,
+    "selected_overlap_count": 8,
+    "candidate_lags": [],
+    "equivalent_lags": [
+      12
+    ],
+    "selected_by_overlap": 8
+  },
+  "summary": {
+    "requested_lag_count": 33,
+    "evaluable_lag_count": 33,
+    "zero_overlap_lag_count": 0,
+    "constant_overlap_lag_count": 0,
+    "total_aligned_pairs": 225,
+    "maximum_effective_overlap": 8,
+    "minimum_positive_effective_overlap": 5,
+    "active_lag_state_count": 33,
+    "state_complexity": "O(lag_count)"
+  },
+  "verification": {
+    "time_identity_checks": 48,
+    "timestamped_observations": 48,
+    "common_tick_seconds": 1.0,
+    "grid_origin_seconds": 0.0,
+    "left_median_positive_delta_seconds": 1.0,
+    "right_median_positive_delta_seconds": 4.0,
+    "left_duplicate_time_identities": 0,
+    "right_duplicate_time_identities": 0,
+    "left_duplicate_extra_observations": 0,
+    "right_duplicate_extra_observations": 0,
+    "invalid_observations": 0,
+    "scale_identity_verified": true,
+    "time_point_identity_verified": true,
+    "backend": "cpp17-long-double-welford"
+  }
+}best_lag=12 coefficient=1.0 merged_best_lag=12
+
