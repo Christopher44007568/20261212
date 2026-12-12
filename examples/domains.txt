@@ -1,0 +1,5 @@
+中国.Example.COM
+a-b.example.org
+..bad..
+ trailing? no
+例え.日本語.
