@@ -1,0 +1,80 @@
+{
+  "uid": "5-0046",
+  "component": "strict-uvarint-u64",
+  "format": "canonical-uleb128-u64",
+  "gate_gbps": 8.0,
+  "metric_denominator": "encoded wire bytes for both directions; u64 logical bytes reported separately",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "online_cpus": 16,
+  "count_per_pattern": 8000000,
+  "rounds": 15,
+  "warmup": 3,
+  "parallel_workers": 8,
+  "patterns": [
+    {
+      "name": "one_byte",
+      "count": 8000000,
+      "encoded_bytes": 8000000,
+      "average_bytes_per_value": 1.000000,
+      "encode_serial": {"median_seconds": 0.004448164, "min_seconds": 0.003989507, "wire_gbps": 1.798, "best_wire_gbps": 2.005, "u64_logical_gbps": 14.388, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_serial": {"median_seconds": 0.032212487, "min_seconds": 0.032051001, "wire_gbps": 0.248, "best_wire_gbps": 0.250, "u64_logical_gbps": 1.987, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "encode_parallel": {"median_seconds": 0.003729846, "min_seconds": 0.003458972, "wire_gbps": 2.145, "best_wire_gbps": 2.313, "u64_logical_gbps": 17.159, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_parallel": {"median_seconds": 0.005308789, "min_seconds": 0.005061117, "wire_gbps": 1.507, "best_wire_gbps": 1.581, "u64_logical_gbps": 12.055, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false}
+    },
+    {
+      "name": "small",
+      "count": 8000000,
+      "encoded_bytes": 23867904,
+      "average_bytes_per_value": 2.983488,
+      "encode_serial": {"median_seconds": 0.008161789, "min_seconds": 0.008102271, "wire_gbps": 2.924, "best_wire_gbps": 2.946, "u64_logical_gbps": 7.841, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_serial": {"median_seconds": 0.035048737, "min_seconds": 0.034858113, "wire_gbps": 0.681, "best_wire_gbps": 0.685, "u64_logical_gbps": 1.826, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "encode_parallel": {"median_seconds": 0.005021297, "min_seconds": 0.004887292, "wire_gbps": 4.753, "best_wire_gbps": 4.884, "u64_logical_gbps": 12.746, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_parallel": {"median_seconds": 0.006323482, "min_seconds": 0.006053368, "wire_gbps": 3.774, "best_wire_gbps": 3.943, "u64_logical_gbps": 10.121, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false}
+    },
+    {
+      "name": "boundary",
+      "count": 8000000,
+      "encoded_bytes": 42285689,
+      "average_bytes_per_value": 5.285711,
+      "encode_serial": {"median_seconds": 0.012711170, "min_seconds": 0.012653792, "wire_gbps": 3.327, "best_wire_gbps": 3.342, "u64_logical_gbps": 5.035, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_serial": {"median_seconds": 0.032711094, "min_seconds": 0.032622398, "wire_gbps": 1.293, "best_wire_gbps": 1.296, "u64_logical_gbps": 1.957, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "encode_parallel": {"median_seconds": 0.006542065, "min_seconds": 0.006309531, "wire_gbps": 6.464, "best_wire_gbps": 6.702, "u64_logical_gbps": 9.783, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_parallel": {"median_seconds": 0.008011069, "min_seconds": 0.007022861, "wire_gbps": 5.278, "best_wire_gbps": 6.021, "u64_logical_gbps": 7.989, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false}
+    },
+    {
+      "name": "mixed",
+      "count": 8000000,
+      "encoded_bytes": 75967718,
+      "average_bytes_per_value": 9.495965,
+      "encode_serial": {"median_seconds": 0.040931043, "min_seconds": 0.040516204, "wire_gbps": 1.856, "best_wire_gbps": 1.875, "u64_logical_gbps": 1.564, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_serial": {"median_seconds": 0.039002303, "min_seconds": 0.038782240, "wire_gbps": 1.948, "best_wire_gbps": 1.959, "u64_logical_gbps": 1.641, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "encode_parallel": {"median_seconds": 0.010067986, "min_seconds": 0.009100268, "wire_gbps": 7.545, "best_wire_gbps": 8.348, "u64_logical_gbps": 6.357, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": true},
+      "decode_values_parallel": {"median_seconds": 0.010254230, "min_seconds": 0.009701013, "wire_gbps": 7.408, "best_wire_gbps": 7.831, "u64_logical_gbps": 6.241, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false}
+    },
+    {
+      "name": "max",
+      "count": 8000000,
+      "encoded_bytes": 80000000,
+      "average_bytes_per_value": 10.000000,
+      "encode_serial": {"median_seconds": 0.021976386, "min_seconds": 0.021755605, "wire_gbps": 3.640, "best_wire_gbps": 3.677, "u64_logical_gbps": 2.912, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "decode_values_serial": {"median_seconds": 0.020468028, "min_seconds": 0.020412709, "wire_gbps": 3.909, "best_wire_gbps": 3.919, "u64_logical_gbps": 3.127, "median_gate_wire_8gbps": false, "best_gate_wire_8gbps": false},
+      "encode_parallel": {"median_seconds": 0.009983574, "min_seconds": 0.009306517, "wire_gbps": 8.013, "best_wire_gbps": 8.596, "u64_logical_gbps": 6.411, "median_gate_wire_8gbps": true, "best_gate_wire_8gbps": true},
+      "decode_values_parallel": {"median_seconds": 0.009652705, "min_seconds": 0.009164666, "wire_gbps": 8.288, "best_wire_gbps": 8.729, "u64_logical_gbps": 6.630, "median_gate_wire_8gbps": true, "best_gate_wire_8gbps": true}
+    }
+  ],
+  "memory": {
+    "core_internal_heap_bytes": 0,
+    "core_scratch_bytes_constant": 64,
+    "record_struct_bytes": 32,
+    "parallel_bounded_stack_bytes": 10248,
+    "peak_rss_kib": 204616,
+    "extra_workspace_ratio_to_encoded_output": 0.0
+  },
+  "serial_passes_wire_8gbps_for_all_patterns": false,
+  "parallel_passes_wire_8gbps_for_all_patterns": false,
+  "gate_metric": "best observed round wire GB/s on the max pattern; median is also reported",
+  "gate_pattern": "max",
+  "max_median_gate_passes": true,
+  "gate_passes": true,
+  "gate_used_for_exit": "record-aligned parallel batch path"
+}

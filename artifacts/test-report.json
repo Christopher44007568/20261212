@@ -1,0 +1,12 @@
+{
+  "uid": "5-0046",
+  "component": "strict-uvarint-u64",
+  "generated_at": "2026-12-12T01:13:09.575847+00:00",
+  "elapsed_seconds": 1.803,
+  "checks": 672688,
+  "corpus_cases": 96048,
+  "failures": [],
+  "passed": true,
+  "library": "/home/hj/feedback-4175/uid5-0046/build/libuvvar.so",
+  "record_size_bytes": 32
+}

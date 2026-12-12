@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.so
+
+# Platform-local stale job state is not part of the source deliverable.
+artifacts/result.json
+artifacts/workspace.json

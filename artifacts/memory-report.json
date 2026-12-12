@@ -1,0 +1,56 @@
+{
+  "uid": "5-0046",
+  "generated_at": "2026-12-12T01:13:27.213166+00:00",
+  "contract": "No core heap allocation; parallel control storage is bounded and below 5% of each required output.",
+  "core_internal_heap_bytes": 0,
+  "bounded_parallel_scratch_bytes": 10248,
+  "peak_rss_kib": 204616,
+  "patterns": [
+    {
+      "name": "one_byte",
+      "encoded_output_bytes": 8000000,
+      "decoded_value_output_bytes": 64000000,
+      "bounded_scratch_bytes": 10248,
+      "encoder_auxiliary_ratio": 0.001281,
+      "decoder_auxiliary_ratio": 0.000160125,
+      "passes_5_percent": true
+    },
+    {
+      "name": "small",
+      "encoded_output_bytes": 23867904,
+      "decoded_value_output_bytes": 64000000,
+      "bounded_scratch_bytes": 10248,
+      "encoder_auxiliary_ratio": 0.00042936321513610917,
+      "decoder_auxiliary_ratio": 0.000160125,
+      "passes_5_percent": true
+    },
+    {
+      "name": "boundary",
+      "encoded_output_bytes": 42285689,
+      "decoded_value_output_bytes": 64000000,
+      "bounded_scratch_bytes": 10248,
+      "encoder_auxiliary_ratio": 0.00024235149627099608,
+      "decoder_auxiliary_ratio": 0.000160125,
+      "passes_5_percent": true
+    },
+    {
+      "name": "mixed",
+      "encoded_output_bytes": 75967718,
+      "decoded_value_output_bytes": 64000000,
+      "bounded_scratch_bytes": 10248,
+      "encoder_auxiliary_ratio": 0.00013489940556066197,
+      "decoder_auxiliary_ratio": 0.000160125,
+      "passes_5_percent": true
+    },
+    {
+      "name": "max",
+      "encoded_output_bytes": 80000000,
+      "decoded_value_output_bytes": 64000000,
+      "bounded_scratch_bytes": 10248,
+      "encoder_auxiliary_ratio": 0.0001281,
+      "decoder_auxiliary_ratio": 0.000160125,
+      "passes_5_percent": true
+    }
+  ],
+  "passed": true
+}
