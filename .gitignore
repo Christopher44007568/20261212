@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+*.o
+paired_binary_audit/native/libpb_core.so
+artifacts/*.log
+artifacts/*.json
+artifacts/*.jsonl
+!artifacts/.gitkeep

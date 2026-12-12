@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paired-binary-audit"
+version = "1.0.0"
+description = "Shard-safe paired binary reconciliation, Tango interval, and identity anomaly audit."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+paired-binary-audit = "paired_binary_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["paired_binary_audit*"]
+
+[tool.setuptools.package-data]
+paired_binary_audit = ["native/*.cpp", "native/*.h", "native/*.so"]
