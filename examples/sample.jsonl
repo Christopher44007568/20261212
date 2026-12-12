@@ -1,0 +1,8 @@
+{"record_id":"tx-0001","segment_id":"north-2026-01","position":0,"amount":"123.45"}
+{"record_id":"tx-0002","segment_id":"north-2026-01","position":1,"amount":"2048"}
+{"record_id":"tx-0003","segment_id":"north-2026-01","position":2,"amount":"3.14"}
+{"record_id":"tx-0004","segment_id":"south-2026-01","position":3,"amount":"300"}
+{"record_id":"tx-0005","segment_id":"south-2026-01","position":4,"amount":"312"}
+{"record_id":"tx-0006","segment_id":"south-2026-01","position":5,"amount":"3999"}
+{"record_id":"tx-0007","segment_id":"quality","position":6,"amount":"0"}
+{"record_id":"tx-0008","segment_id":"quality","position":7,"amount":"invalid"}

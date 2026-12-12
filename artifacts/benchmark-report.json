@@ -1,0 +1,143 @@
+{
+  "schema": "leading-digit-audit-benchmark/1.0",
+  "generated_at_utc": "2026-12-12T00:07:49.949723+00:00",
+  "uid": "5-0075",
+  "implementation": "C++17 single-process streaming scanner with fixed 9-bucket counters per segment",
+  "threshold_records_per_second": 5000000,
+  "overall_threshold_passed": true,
+  "host": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "cpu_count": 16,
+    "cwd": "/home/hj/feedback-4175/uid5-0075"
+  },
+  "profiles": [
+    {
+      "format": "csv",
+      "record_count": 5000000,
+      "input_bytes": 183888927,
+      "rounds": [
+        {
+          "round": 1,
+          "elapsed_seconds": 0.686186,
+          "records_per_second": 7286649.66,
+          "stderr_tail": ""
+        },
+        {
+          "round": 2,
+          "elapsed_seconds": 0.698627,
+          "records_per_second": 7156899.388,
+          "stderr_tail": ""
+        },
+        {
+          "round": 3,
+          "elapsed_seconds": 0.704721,
+          "records_per_second": 7095008.316,
+          "stderr_tail": ""
+        },
+        {
+          "round": 4,
+          "elapsed_seconds": 1.177898,
+          "records_per_second": 4244849.857,
+          "stderr_tail": ""
+        },
+        {
+          "round": 5,
+          "elapsed_seconds": 0.695388,
+          "records_per_second": 7190228.319,
+          "stderr_tail": ""
+        }
+      ],
+      "median_records_per_second": 7156899.388,
+      "best_records_per_second": 7286649.66,
+      "worst_records_per_second": 4244849.857,
+      "threshold_records_per_second": 5000000,
+      "threshold_passed": true,
+      "correctness_passed": true,
+      "correctness_summary": {
+        "record_count": 5000000,
+        "valid_sample_count": 5000000,
+        "segment_count": 16,
+        "digit_counts": {
+          "1": 555556,
+          "2": 555556,
+          "3": 555555,
+          "4": 555556,
+          "5": 555555,
+          "6": 555556,
+          "7": 555555,
+          "8": 555556,
+          "9": 555555
+        },
+        "retained_record_count": 0,
+        "suspicious_segment_count": 16
+      },
+      "child_peak_max_rss_kib": 14192,
+      "measurement_scope": "end-to-end CLI wall time including process startup, buffered file read, format parsing, exact leading-digit extraction, segment state merge-equivalent accumulation, policy evaluation and JSON report serialization"
+    },
+    {
+      "format": "jsonl",
+      "record_count": 5000000,
+      "input_bytes": 448888890,
+      "rounds": [
+        {
+          "round": 1,
+          "elapsed_seconds": 0.55526,
+          "records_per_second": 9004784.71,
+          "stderr_tail": ""
+        },
+        {
+          "round": 2,
+          "elapsed_seconds": 0.551869,
+          "records_per_second": 9060122.449,
+          "stderr_tail": ""
+        },
+        {
+          "round": 3,
+          "elapsed_seconds": 0.541582,
+          "records_per_second": 9232207.66,
+          "stderr_tail": ""
+        },
+        {
+          "round": 4,
+          "elapsed_seconds": 0.866393,
+          "records_per_second": 5771053.97,
+          "stderr_tail": ""
+        },
+        {
+          "round": 5,
+          "elapsed_seconds": 0.565033,
+          "records_per_second": 8849045.828,
+          "stderr_tail": ""
+        }
+      ],
+      "median_records_per_second": 9004784.71,
+      "best_records_per_second": 9232207.66,
+      "worst_records_per_second": 5771053.97,
+      "threshold_records_per_second": 5000000,
+      "threshold_passed": true,
+      "correctness_passed": true,
+      "correctness_summary": {
+        "record_count": 5000000,
+        "valid_sample_count": 5000000,
+        "segment_count": 16,
+        "digit_counts": {
+          "1": 555556,
+          "2": 555556,
+          "3": 555555,
+          "4": 555556,
+          "5": 555555,
+          "6": 555556,
+          "7": 555555,
+          "8": 555556,
+          "9": 555555
+        },
+        "retained_record_count": 0,
+        "suspicious_segment_count": 16
+      },
+      "child_peak_max_rss_kib": 14728,
+      "measurement_scope": "end-to-end CLI wall time including process startup, buffered file read, format parsing, exact leading-digit extraction, segment state merge-equivalent accumulation, policy evaluation and JSON report serialization"
+    }
+  ]
+}

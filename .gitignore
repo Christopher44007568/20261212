@@ -1,0 +1,9 @@
+/build/
+__pycache__/
+*.pyc
+/artifacts/workspace.json
+/artifacts/benchmark-data/
+/artifacts/acceptance-fixtures/
+/artifacts/benchmark-verification-*.json
+/artifacts/*.log
+*.tmp

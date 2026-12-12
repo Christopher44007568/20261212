@@ -1,0 +1,9 @@
+[project]
+name = "leading-digit-audit"
+version = "1.0.0"
+description = "Streaming Benford first-digit compliance audit with segment identities and a Decimal reference"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["leading_digit_audit"]

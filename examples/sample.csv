@@ -1,0 +1,7 @@
+record_id,segment_id,amount,position
+csv-0001,east-store,12.50,0
+csv-0002,east-store,120,1
+csv-0003,east-store,1000,2
+csv-0004,west-store,9.80,3
+csv-0005,west-store,0.0098,4
+csv-0006,west-store,9800,5

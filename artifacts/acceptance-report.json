@@ -1,0 +1,237 @@
+{
+  "generated_at_utc": "2026-12-12T00:10:24.816967+00:00",
+  "uid": "5-0075",
+  "project": "leading-digit-audit-cpp17",
+  "checks_total": 32,
+  "checks_passed": 32,
+  "checks_failed": 0,
+  "overall_pass": true,
+  "checks": [
+    {
+      "name": "c++-unit-tests",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "tail": "make[1]: Entering directory '/home/hj/feedback-4175/uid5-0075'\n./build/test_audit\nleading-digit-audit C++ checks: 74 passed\nmake[1]: Leaving directory '/home/hj/feedback-4175/uid5-0075'\n"
+      }
+    },
+    {
+      "name": "c++-cli-build",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "empty-jsonl-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "empty-jsonl-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "header-only-csv-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "header-only-csv-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "power-of-ten-scaling-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "power-of-ten-scaling-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "power-of-ten-scaling-semantic-assertions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "duplicate-records-are-counted-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "duplicate-records-are-counted-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "duplicate-records-are-counted-semantic-assertions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extreme-and-arbitrary-length-magnitudes-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "extreme-and-arbitrary-length-magnitudes-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "extreme-and-arbitrary-length-magnitudes-semantic-assertions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "invalid-numbers-have-first-position-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "invalid-numbers-have-first-position-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "invalid-numbers-have-first-position-semantic-assertions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "csv-header-parsing-cli-exit",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "csv-header-parsing-decimal-reference-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "csv-header-parsing-semantic-assertions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "core-scenario-cli-exit",
+      "passed": true,
+      "details": {
+        "stderr": ""
+      }
+    },
+    {
+      "name": "core-scenario-decimal-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "core-scenario-segment-identity",
+      "passed": true,
+      "details": {
+        "suspicious_ids": [
+          "A-biased-digit-3",
+          "B-offset-digit-1"
+        ]
+      }
+    },
+    {
+      "name": "core-scenario-overall-close",
+      "passed": true,
+      "details": {
+        "overall_mad": 0.0010237056308231704,
+        "overall_rules": []
+      }
+    },
+    {
+      "name": "core-scenario-first-anomaly-position",
+      "passed": true,
+      "details": {
+        "kind": "leading_digit_deviation",
+        "position": 7,
+        "line": 8,
+        "source": "/home/hj/feedback-4175/uid5-0075/artifacts/acceptance-fixtures/core-aggregate-close-segments-wrong.jsonl",
+        "record_id": "A-biased-digit-3-0007",
+        "segment_id": "A-biased-digit-3",
+        "digit": 3,
+        "reason": "mad_gt_0.015|max_digit_share_deviation_ge_0.1|chi_square_p_lt_0.05"
+      }
+    },
+    {
+      "name": "core-shards-reversed-cli-exit",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "core-shards-reversed-merge-parity",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "core-shards-reversed-identity-and-first",
+      "passed": true,
+      "details": {
+        "ids": [
+          "A-biased-digit-3",
+          "B-offset-digit-1"
+        ],
+        "first": {
+          "kind": "leading_digit_deviation",
+          "position": 7,
+          "line": 8,
+          "source": "/home/hj/feedback-4175/uid5-0075/artifacts/acceptance-fixtures/core-shard-0.jsonl",
+          "record_id": "A-biased-digit-3-0007",
+          "segment_id": "A-biased-digit-3",
+          "digit": 3,
+          "reason": "mad_gt_0.015|max_digit_share_deviation_ge_0.1|chi_square_p_lt_0.05"
+        }
+      }
+    },
+    {
+      "name": "random-differential-cli-exit",
+      "passed": true,
+      "details": {
+        "stderr": ""
+      }
+    },
+    {
+      "name": "random-12k-decimal-differential",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "random-12k-record-count",
+      "passed": true,
+      "details": {
+        "actual": 12000,
+        "expected": 12000
+      }
+    }
+  ]
+}
