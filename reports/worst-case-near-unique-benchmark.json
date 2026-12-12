@@ -1,0 +1,45 @@
+{
+  "bench": "attributable_audit_update",
+  "records": 1200000,
+  "rounds": [
+    {
+      "round": 1,
+      "records": 1200000,
+      "elapsed_seconds": 1.20538663,
+      "records_per_second": 995531.2014701872,
+      "unique_persons": 1188000
+    },
+    {
+      "round": 2,
+      "records": 1200000,
+      "elapsed_seconds": 0.966992912,
+      "records_per_second": 1240960.4921695641,
+      "unique_persons": 1188000
+    },
+    {
+      "round": 3,
+      "records": 1200000,
+      "elapsed_seconds": 0.985333999,
+      "records_per_second": 1217861.1528860885,
+      "unique_persons": 1188000
+    },
+    {
+      "round": 4,
+      "records": 1200000,
+      "elapsed_seconds": 0.965184207,
+      "records_per_second": 1243285.987583508,
+      "unique_persons": 1188000
+    },
+    {
+      "round": 5,
+      "records": 1200000,
+      "elapsed_seconds": 0.994584178,
+      "records_per_second": 1206534.375414124,
+      "unique_persons": 1188000
+    }
+  ],
+  "median_records_per_second": 1217861.1528860885,
+  "gate_records_per_second": 1200000,
+  "passed": true,
+  "measurement_scope": "JSONL parsing, identity/version checks, deduplication, and state updates"
+}

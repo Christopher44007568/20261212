@@ -1,0 +1,9 @@
+[project]
+name = "attributable-audit-verification"
+version = "0.1.0"
+description = "Standard-library Python reference and acceptance checks for the Rust attributable-fraction audit"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-dir = "tests"

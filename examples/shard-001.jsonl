@@ -1,0 +1,7 @@
+{"person_id":"p-001","group":"A","group_version":1,"exposed":true,"event":true,"version":1}
+{"person_id":"p-002","group":"A","group_version":1,"exposed":true,"event":false,"version":1}
+{"person_id":"p-003","group":"A","group_version":1,"exposed":false,"event":true,"version":1}
+{"person_id":"p-004","group":"A","group_version":1,"exposed":false,"event":false,"version":1}
+{"person_id":"p-005","group":null,"group_version":1,"exposed":true,"event":true,"version":1}
+{"person_id":"p-006","group":"","group_version":1,"exposed":false,"event":true,"version":1}
+{"person_id":"p-001","group":"A","group_version":1,"exposed":true,"event":true,"version":1}

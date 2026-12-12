@@ -1,0 +1,68 @@
+{
+  "schema": "attributable-audit-benchmark/1",
+  "generated_at_utc": "2026-12-12T02:07:29Z",
+  "measurement_scope": "end-to-end CLI wall time including JSONL fast scan, identity/group version checks, deduplication, state updates, report serialization, and file write",
+  "profile": "mixed_20k_duplicate_identities_and_32_groups",
+  "warmup_elapsed_seconds": 0.563339,
+  "record_count": 1200000,
+  "unique_persons": 20000,
+  "duplicate_identity_count": 20000,
+  "group_count": 32,
+  "rounds": [
+    {
+      "round": 1,
+      "elapsed_seconds": 0.547737,
+      "records_per_second": 2190833.693,
+      "input_records": 1200000,
+      "unique_persons": 20000,
+      "duplicate_identity_count": 20000,
+      "group_count": 32
+    },
+    {
+      "round": 2,
+      "elapsed_seconds": 0.541652,
+      "records_per_second": 2215444.595,
+      "input_records": 1200000,
+      "unique_persons": 20000,
+      "duplicate_identity_count": 20000,
+      "group_count": 32
+    },
+    {
+      "round": 3,
+      "elapsed_seconds": 0.56201,
+      "records_per_second": 2135192.967,
+      "input_records": 1200000,
+      "unique_persons": 20000,
+      "duplicate_identity_count": 20000,
+      "group_count": 32
+    },
+    {
+      "round": 4,
+      "elapsed_seconds": 0.538274,
+      "records_per_second": 2229348.955,
+      "input_records": 1200000,
+      "unique_persons": 20000,
+      "duplicate_identity_count": 20000,
+      "group_count": 32
+    },
+    {
+      "round": 5,
+      "elapsed_seconds": 0.537868,
+      "records_per_second": 2231029.799,
+      "input_records": 1200000,
+      "unique_persons": 20000,
+      "duplicate_identity_count": 20000,
+      "group_count": 32
+    }
+  ],
+  "median_records_per_second": 2215444.595,
+  "minimum_records_per_second": 2135192.967,
+  "gate_records_per_second": 1200000,
+  "threshold_passed": true,
+  "host": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "cpu_count": 16,
+    "python": "3.12.3"
+  }
+}

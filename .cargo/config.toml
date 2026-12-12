@@ -1,0 +1,4 @@
+[build]
+# The acceptance environment is this WSL2 host.  Native codegen keeps the
+# zero-dependency streaming hot path competitive at the 1.2M record gate.
+rustflags = ["-C", "target-cpu=native"]

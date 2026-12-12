@@ -1,0 +1,185 @@
+{
+  "generated_at_utc": "2026-12-12T02:07:29Z",
+  "elapsed_seconds": 4.23,
+  "passed": true,
+  "check_count": 18,
+  "failure_count": 0,
+  "checks": [
+    {
+      "name": "cargo-build-release",
+      "passed": true,
+      "detail": {
+        "elapsed_seconds": 0.01,
+        "detail": "Finished `release` profile [optimized] target(s) in 0.00s"
+      }
+    },
+    {
+      "name": "python-unittest",
+      "passed": true,
+      "detail": "----------------------------------------------------------------------\nRan 3 tests in 0.298s\n\nOK"
+    },
+    {
+      "name": "frozen/empty/decimal-reference-parity",
+      "passed": true,
+      "detail": "records=0 valid=0"
+    },
+    {
+      "name": "frozen/empty/hard-contract",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "frozen/zero_exposure/decimal-reference-parity",
+      "passed": true,
+      "detail": "records=3 valid=3"
+    },
+    {
+      "name": "frozen/zero_exposure/hard-contract",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "frozen/zero_events/decimal-reference-parity",
+      "passed": true,
+      "detail": "records=8 valid=8"
+    },
+    {
+      "name": "frozen/zero_events/hard-contract",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "frozen/all_exposed/decimal-reference-parity",
+      "passed": true,
+      "detail": "records=5 valid=5"
+    },
+    {
+      "name": "frozen/all_exposed/hard-contract",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "frozen/missing_group_and_duplicates/decimal-reference-parity",
+      "passed": true,
+      "detail": "records=5 valid=4"
+    },
+    {
+      "name": "frozen/missing_group_and_duplicates/hard-contract",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "frozen/comprehensive_cross_shard/decimal-reference-parity",
+      "passed": true,
+      "detail": "records=48 valid=42"
+    },
+    {
+      "name": "frozen/comprehensive_cross_shard/hard-contract",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "random-shard-differential-40-scenarios",
+      "passed": true,
+      "detail": {
+        "failed": 0,
+        "failures": []
+      }
+    },
+    {
+      "name": "group-and-identity-invariants",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "zero-event-no-defaults",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "throughput-1200000-records-per-second",
+      "passed": true,
+      "detail": {
+        "median_rps": 2215444.595,
+        "minimum_rps": 2135192.967,
+        "rounds": [
+          2190833.693,
+          2215444.595,
+          2135192.967,
+          2229348.955,
+          2231029.799
+        ],
+        "profile": "mixed_20k_duplicate_identities_and_32_groups"
+      }
+    }
+  ],
+  "failures": [],
+  "benchmark": {
+    "schema": "attributable-audit-benchmark/1",
+    "generated_at_utc": "2026-12-12T02:07:29Z",
+    "measurement_scope": "end-to-end CLI wall time including JSONL fast scan, identity/group version checks, deduplication, state updates, report serialization, and file write",
+    "profile": "mixed_20k_duplicate_identities_and_32_groups",
+    "warmup_elapsed_seconds": 0.563339,
+    "record_count": 1200000,
+    "unique_persons": 20000,
+    "duplicate_identity_count": 20000,
+    "group_count": 32,
+    "rounds": [
+      {
+        "round": 1,
+        "elapsed_seconds": 0.547737,
+        "records_per_second": 2190833.693,
+        "input_records": 1200000,
+        "unique_persons": 20000,
+        "duplicate_identity_count": 20000,
+        "group_count": 32
+      },
+      {
+        "round": 2,
+        "elapsed_seconds": 0.541652,
+        "records_per_second": 2215444.595,
+        "input_records": 1200000,
+        "unique_persons": 20000,
+        "duplicate_identity_count": 20000,
+        "group_count": 32
+      },
+      {
+        "round": 3,
+        "elapsed_seconds": 0.56201,
+        "records_per_second": 2135192.967,
+        "input_records": 1200000,
+        "unique_persons": 20000,
+        "duplicate_identity_count": 20000,
+        "group_count": 32
+      },
+      {
+        "round": 4,
+        "elapsed_seconds": 0.538274,
+        "records_per_second": 2229348.955,
+        "input_records": 1200000,
+        "unique_persons": 20000,
+        "duplicate_identity_count": 20000,
+        "group_count": 32
+      },
+      {
+        "round": 5,
+        "elapsed_seconds": 0.537868,
+        "records_per_second": 2231029.799,
+        "input_records": 1200000,
+        "unique_persons": 20000,
+        "duplicate_identity_count": 20000,
+        "group_count": 32
+      }
+    ],
+    "median_records_per_second": 2215444.595,
+    "minimum_records_per_second": 2135192.967,
+    "gate_records_per_second": 1200000,
+    "threshold_passed": true,
+    "host": {
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "machine": "x86_64",
+      "cpu_count": 16,
+      "python": "3.12.3"
+    }
+  }
+}

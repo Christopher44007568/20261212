@@ -1,0 +1,5 @@
+{"person_id":"p-005","group":"B","group_version":2,"exposed":true,"event":true,"version":2}
+{"person_id":"p-007","group":"B","group_version":1,"exposed":true,"event":true,"version":1}
+{"person_id":"p-008","group":"B","group_version":1,"exposed":false,"event":true,"version":1}
+{"person_id":"p-009","group":"B","group_version":1,"exposed":false,"event":false,"version":1}
+{"person_id":"p-003","group":"A","group_version":1,"exposed":false,"event":true,"version":1}
