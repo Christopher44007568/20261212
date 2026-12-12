@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "edge-cases",
+      "comparisons": 21,
+      "ok": true
+    },
+    {
+      "name": "overlap-duplicates-updates",
+      "comparisons": 8,
+      "ok": true
+    },
+    {
+      "name": "tail-rule",
+      "comparisons": 2000,
+      "ok": true
+    },
+    {
+      "name": "large-batch",
+      "comparisons": 100000,
+      "ok": true
+    },
+    {
+      "name": "jsonl-consecutive-updates-and-empty-query",
+      "comparisons": 15,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-0",
+      "comparisons": 902,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-1",
+      "comparisons": 936,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-2",
+      "comparisons": 872,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-3",
+      "comparisons": 950,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-4",
+      "comparisons": 1100,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-5",
+      "comparisons": 1004,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-6",
+      "comparisons": 963,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-7",
+      "comparisons": 976,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-8",
+      "comparisons": 1080,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-9",
+      "comparisons": 1049,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-10",
+      "comparisons": 853,
+      "ok": true
+    },
+    {
+      "name": "random-stream-fuzz-11",
+      "comparisons": 1176,
+      "ok": true
+    },
+    {
+      "name": "empty-batch",
+      "comparisons": 1,
+      "ok": true
+    },
+    {
+      "name": "text-protocol-boundaries",
+      "comparisons": 8,
+      "ok": true
+    }
+  ],
+  "total_checks": 113914
+}

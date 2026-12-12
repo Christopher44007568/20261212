@@ -1,0 +1,148 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-12-12T01:22:31.374024+00:00",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "cpu_count": 16,
+    "compiler": "g++ 13.3 with -std=c++17 -O3 -march=native"
+  },
+  "contract": {
+    "throughput_floor_qps_single_thread_median": 20000000,
+    "index_to_rule_text_ratio_limit": 2.0,
+    "comparison_oracle": "python/cidr_reference.py full scan with longest-prefix/version/sequence order"
+  },
+  "tests": {
+    "native_checks": 96067,
+    "differential_groups": 19,
+    "differential_comparisons": 113914
+  },
+  "benchmarks": {
+    "mixed": {
+      "schema": "cidr-bench/v1",
+      "mode": "mixed",
+      "rules": 200000,
+      "queries": 20000000,
+      "seed": 20261212,
+      "repeats": 3,
+      "build_seconds": 1.809558644,
+      "warmup_seconds": 0.003551504,
+      "seconds": [
+        0.305358837,
+        0.299250367,
+        0.288848875
+      ],
+      "qps": [
+        65496712.64303381,
+        66833669.079510264,
+        69240359.68635848
+      ],
+      "qps_median": 66833669.079510264,
+      "qps_best": 69240359.68635848,
+      "qps_worst": 65496712.64303381,
+      "checksum": -7822384101592181222,
+      "rule_text_bytes": 5347809,
+      "index_bytes": 2863792,
+      "index_capacity_bytes": 2863792,
+      "index_to_rule_text_ratio": 0.5355075321500824,
+      "peak_rss_kib": 172976,
+      "verification_enabled": true,
+      "verification_checks": 20000,
+      "verification_ok": true,
+      "gate_qps": 20000000,
+      "gate_passed": true
+    },
+    "hosts": {
+      "schema": "cidr-bench/v1",
+      "mode": "hosts",
+      "rules": 200000,
+      "queries": 20000000,
+      "seed": 20261212,
+      "repeats": 1,
+      "build_seconds": 0.081331939,
+      "warmup_seconds": 0.003170459,
+      "seconds": [
+        0.30343562
+      ],
+      "qps": [
+        65911839.8822129
+      ],
+      "qps_median": 65911839.8822129,
+      "qps_best": 65911839.8822129,
+      "qps_worst": 65911839.8822129,
+      "checksum": -2227821929742083935,
+      "rule_text_bytes": 6056477,
+      "index_bytes": 6283504,
+      "index_capacity_bytes": 6283504,
+      "index_to_rule_text_ratio": 1.0374849933385366,
+      "peak_rss_kib": 187544,
+      "verification_enabled": true,
+      "verification_checks": 20000,
+      "verification_ok": true,
+      "gate_qps": 20000000,
+      "gate_passed": true
+    },
+    "duplicates": {
+      "schema": "cidr-bench/v1",
+      "mode": "duplicates",
+      "rules": 200000,
+      "queries": 20000000,
+      "seed": 20261212,
+      "repeats": 1,
+      "build_seconds": 0.417503684,
+      "warmup_seconds": 0.000530871,
+      "seconds": [
+        0.052255383
+      ],
+      "qps": [
+        382735688.68493414
+      ],
+      "qps_median": 382735688.68493414,
+      "qps_best": 382735688.68493414,
+      "qps_worst": 382735688.68493414,
+      "checksum": -8462251276842642446,
+      "rule_text_bytes": 4896963,
+      "index_bytes": 524560,
+      "index_capacity_bytes": 524560,
+      "index_to_rule_text_ratio": 0.10711945342450004,
+      "peak_rss_kib": 165616,
+      "verification_enabled": true,
+      "verification_checks": 20000,
+      "verification_ok": true,
+      "gate_qps": 20000000,
+      "gate_passed": true
+    },
+    "tail": {
+      "schema": "cidr-bench/v1",
+      "mode": "tail",
+      "rules": 200000,
+      "queries": 20000000,
+      "seed": 20261212,
+      "repeats": 1,
+      "build_seconds": 1.707470502,
+      "warmup_seconds": 0.002871774,
+      "seconds": [
+        0.291084617
+      ],
+      "qps": [
+        68708543.26183785
+      ],
+      "qps_median": 68708543.26183785,
+      "qps_best": 68708543.26183785,
+      "qps_worst": 68708543.26183785,
+      "checksum": -8266349262008014066,
+      "rule_text_bytes": 5347806,
+      "index_bytes": 2863792,
+      "index_capacity_bytes": 2863792,
+      "index_to_rule_text_ratio": 0.5355078325578752,
+      "peak_rss_kib": 173052,
+      "verification_enabled": true,
+      "verification_checks": 20000,
+      "verification_ok": true,
+      "gate_qps": 20000000,
+      "gate_passed": true
+    }
+  },
+  "failures": []
+}

@@ -1,0 +1,8 @@
+{"request_id":"load","op":"replace","rules":[{"id":1,"prefix":"0.0.0.0/0","version":1},{"id":2,"prefix":"10.0.0.0/8","version":1}]}
+{"request_id":"query","op":"query","queries":["8.8.8.8","10.1.1.1"]}
+{"request_id":"empty","op":"query","queries":[]}
+{"request_id":"update","op":"upsert","rule":{"id":3,"prefix":"10.1.0.0/16","version":2}}
+{"request_id":"query-longer","op":"query","queries":["10.1.1.1"]}
+{"request_id":"delete","op":"delete","id":2}
+{"request_id":"query-after-delete","op":"query","queries":["10.1.1.1","10.2.2.2"]}
+{"request_id":"stats","op":"stats"}
