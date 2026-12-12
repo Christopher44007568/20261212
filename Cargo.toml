@@ -1,0 +1,22 @@
+[package]
+name = "blockstream-parser"
+version = "0.1.0"
+edition = "2024"
+description = "Incremental Bitcoin block-stream parser"
+
+[lib]
+name = "blockstream_parser"
+path = "src/lib.rs"
+
+[dependencies]
+sha2 = "0.10.9"
+
+[[bin]]
+name = "blockstream-scan"
+path = "src/main.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+
