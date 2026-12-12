@@ -1,0 +1,10 @@
+[package]
+name = "rlp-stream"
+version = "0.1.0"
+edition = "2021"
+description = "Streaming RLP decoder: value tree, empty-value kinds, raw byte ranges, nesting depth, first error position; chunk-boundary invariant"
+license = "MIT OR Apache-2.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
