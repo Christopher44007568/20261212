@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arcface-class-shard"
+version = "0.1.0"
+description = "Exact class-sharded additive angular margin ArcFace"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+arcface-shard = "arcface_shard.cli:main"
+
+[tool.setuptools]
+packages = ["arcface_shard"]
+
+[tool.setuptools.package-data]
+arcface_shard = ["native/*.c", "native/*.so"]
