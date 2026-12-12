@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concordance-audit"
+version = "1.0.0"
+description = "Auditable survival concordance with explicit censoring, tie, identity and interval semantics"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+concordance-audit = "concordance_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["concordance_audit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

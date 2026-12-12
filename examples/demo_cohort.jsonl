@@ -1,0 +1,6 @@
+{"id": "early-event", "time": 1, "event": true, "score": 1.0}
+{"id": "earlier-censor", "time": 2, "event": false, "score": 0.0}
+{"id": "mid-event-a", "time": 3, "event": true, "score": 0.0}
+{"id": "mid-censor", "time": 3, "event": false, "score": 0.0}
+{"id": "mid-event-b", "time": 3, "event": true, "score": 1.0}
+{"id": "tail-event", "time": 4, "event": true, "score": 1.0}
