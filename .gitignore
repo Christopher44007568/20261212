@@ -1,0 +1,13 @@
+# Build output
+/build/
+
+# Go test and coverage artifacts
+*.test
+*.out
+coverage.txt
+
+# Local temporary outputs
+/tmp/
+
+# Harness-generated reports and fixtures remain on disk but are not source.
+/artifacts/
