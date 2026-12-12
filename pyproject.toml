@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minv-sqrt"
+version = "1.0.0"
+description = "Symmetric matrix inverse-square-root transform with idempotent block assembly"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "mpmath>=1.3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["minv_sqrt*", "misqrt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
