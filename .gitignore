@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+lib/
+*.so
+artifacts/rgb565-accept-*/
+*.tmp
+*.bak

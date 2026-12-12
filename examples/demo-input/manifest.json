@@ -1,0 +1,29 @@
+{
+  "schema": "rgb565plane-input/v1",
+  "frames": [
+    {
+      "id": "all-black-2x2",
+      "width": 2,
+      "height": 2,
+      "path": "black_2x2.rgba"
+    },
+    {
+      "id": "all-white-3x1-odd-width",
+      "width": 3,
+      "height": 1,
+      "path": "white_3x1.rgba"
+    },
+    {
+      "id": "edge-pattern-5x3",
+      "width": 5,
+      "height": 3,
+      "path": "edge_5x3.rgba"
+    },
+    {
+      "id": "duplicate-edge-pattern",
+      "width": 5,
+      "height": 3,
+      "path": "edge_5x3.rgba"
+    }
+  ]
+}
