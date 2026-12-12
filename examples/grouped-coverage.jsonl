@@ -1,0 +1,11 @@
+{"sequence":1,"sample_id":"h-1","segment_id":"main","model_version":"v1","lower":0,"upper":2,"outcome":1}
+{"sequence":2,"sample_id":"h-2","segment_id":"main","model_version":"v1","lower":0,"upper":2,"outcome":2}
+{"sequence":3,"sample_id":"h-3","segment_id":"main","model_version":"v1","lower":0,"upper":2,"outcome":0}
+{"sequence":4,"sample_id":"h-4","segment_id":"main","model_version":"v1","lower":0,"upper":2,"outcome":1.5}
+{"sequence":5,"sample_id":"t-1","segment_id":"tail-0","model_version":"v2","lower":0,"upper":1,"outcome":0}
+{"sequence":6,"sample_id":"t-2","segment_id":"tail-0","model_version":"v2","lower":0,"upper":1,"outcome":1}
+{"sequence":7,"sample_id":"t-3","segment_id":"tail-0","model_version":"v2","lower":0,"upper":1,"outcome":0}
+{"sequence":8,"sample_id":"t-4","segment_id":"tail-0","model_version":"v2","lower":0,"upper":1,"outcome":1}
+{"sequence":9,"sample_id":"t-5","segment_id":"tail-0","model_version":"v2","lower":0,"upper":1,"outcome":0}
+{"sequence":10,"sample_id":"t-6","segment_id":"tail-0","model_version":"v2","lower":0,"upper":1,"outcome":5}
+{"sequence":11,"sample_id":"n-1","segment_id":"tail-0","model_version":"v2","lower":0,"upper":0,"outcome":0}

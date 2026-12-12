@@ -1,0 +1,57 @@
+{
+  "schema": "grouped-interval-coverage-benchmark/1.0",
+  "generated_at_utc": "2026-12-12T00:28:10.532865+00:00",
+  "implementation": "Go 1.24+ standard library; custom JSONL scanner and streaming group state",
+  "measurement_scope": "end-to-end CLI wall time including file read, JSON parsing, deduplication, label joining, aggregation, and JSON report writing",
+  "record_count": 1500000,
+  "rounds": 5,
+  "threshold_records_per_second": 1500000,
+  "median_records_per_second": 1511486.237,
+  "best_records_per_second": 1568847.951,
+  "worst_records_per_second": 1391362.178,
+  "threshold_passed": true,
+  "build_seconds": 0.305681,
+  "fixture_generation_seconds": 3.725174,
+  "fixture_bytes": 196924658,
+  "host": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "cpu_count": 16,
+    "go": "go version go1.27.5 linux/amd64"
+  },
+  "correctness": {
+    "received_record_count": 1500000,
+    "input_error_count": 0,
+    "active_segment_group_count": 74,
+    "global_coverage": 0.941176,
+    "audit_verdict": "pass"
+  },
+  "round_reports": [
+    {
+      "round": 1,
+      "elapsed_seconds": 0.992401,
+      "records_per_second": 1511486.237
+    },
+    {
+      "round": 2,
+      "elapsed_seconds": 0.98283,
+      "records_per_second": 1526205.388
+    },
+    {
+      "round": 3,
+      "elapsed_seconds": 1.018409,
+      "records_per_second": 1472885.409
+    },
+    {
+      "round": 4,
+      "elapsed_seconds": 1.07808,
+      "records_per_second": 1391362.178
+    },
+    {
+      "round": 5,
+      "elapsed_seconds": 0.956116,
+      "records_per_second": 1568847.951
+    }
+  ]
+}
