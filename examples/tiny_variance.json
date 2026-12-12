@@ -1,0 +1,23 @@
+{
+  "backend": "native",
+  "covariance_floor": 1e-300,
+  "components": [
+    {
+      "id": "wide",
+      "weight": 0.4,
+      "mean": [0.0, 0.0],
+      "covariance": [1.0, 0.1, 0.1, 0.5]
+    },
+    {
+      "id": "tiny",
+      "weight": 0.6,
+      "mean": [1e-150, 0.0],
+      "variance": 1e-300
+    }
+  ],
+  "samples": [
+    {"id": "s0", "x": [5e-151, 0.0]},
+    {"id": "s1", "x": [0.0, 1.0]},
+    {"id": "s2", "x": [5e-151, 0.0]}
+  ]
+}

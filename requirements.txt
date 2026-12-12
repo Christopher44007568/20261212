@@ -1,0 +1,1 @@
+# No third-party runtime dependencies. The optional native core uses C++20 only.

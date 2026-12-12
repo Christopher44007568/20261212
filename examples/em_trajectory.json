@@ -1,0 +1,15 @@
+{
+  "backend": "native",
+  "iterations": 4,
+  "empty_policy": "freeze",
+  "components": [
+    {"id": "left", "weight": 0.5, "mean": [-1.0], "variance": 1.0},
+    {"id": "right", "weight": 0.5, "mean": [1.0], "variance": 1.0}
+  ],
+  "samples": [
+    {"id": "s0", "x": [-1.1]},
+    {"id": "s1", "x": [-0.9]},
+    {"id": "s2", "x": [1.05]},
+    {"id": "s3", "x": [0.95]}
+  ]
+}

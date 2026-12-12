@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gmm-responsibility"
+version = "1.0.0"
+description = "Deterministic Gaussian-mixture responsibilities with stable component identity"
+requires-python = ">=3.10"
+authors = [{name = "GMM Responsibility Contributors"}]
+
+[project.scripts]
+gmm-responsibility = "gmm_responsibility.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "python"}
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.setuptools.package-data]
+gmm_responsibility = ["libgmm_core.so"]
