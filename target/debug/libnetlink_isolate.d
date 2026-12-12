@@ -1,0 +1,1 @@
+/home/hj/userfeedback2/uid5-0025/target/debug/libnetlink_isolate.rlib: /home/hj/userfeedback2/uid5-0025/src/conn.rs /home/hj/userfeedback2/uid5-0025/src/family.rs /home/hj/userfeedback2/uid5-0025/src/lib.rs /home/hj/userfeedback2/uid5-0025/src/types.rs
