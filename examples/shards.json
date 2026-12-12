@@ -1,0 +1,34 @@
+{
+  "shards": [
+    {
+      "shard_id": "node-b-tail",
+      "node_id": "node-b",
+      "sequence": 9,
+      "images": [
+        {
+          "image_id": "image-7",
+          "order": 7,
+          "shape": [2, 3],
+          "pixel_indices": [4, 5],
+          "predictions": [0.4, 0.9],
+          "targets": [0.0, 1.0]
+        }
+      ]
+    },
+    {
+      "shard_id": "node-a-head",
+      "node_id": "node-a",
+      "sequence": 0,
+      "images": [
+        {
+          "image_id": "image-7",
+          "order": 7,
+          "shape": [2, 3],
+          "pixel_indices": [0, 1, 2, 3],
+          "predictions": [0.1, 0.2, 0.3, 0.4],
+          "targets": [0.0, 0.0, 1.0, 0.0]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segmentation-loss"
+version = "1.0.0"
+description = "Per-image soft Dice loss with isolated denominators and bounded scratch"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+segmentation-loss = "segmentation_loss.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["segmentation_loss*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
