@@ -1,0 +1,8 @@
+build/
+*.o
+*.a
+*.tmp
+artifacts/evaluate.json
+artifacts/train.json
+artifacts/*.ckpt
+
