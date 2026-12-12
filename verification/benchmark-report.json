@@ -1,0 +1,56 @@
+{
+  "samples": 200000,
+  "quantile_count": 8,
+  "rounds": 5,
+  "seed": 20261212,
+  "fast_median_seconds": 0.07348748200456612,
+  "reference_median_seconds": 0.801277389000461,
+  "fast_median_samples_per_second": 2721551.9506787984,
+  "reference_median_samples_per_second": 249601.45231289553,
+  "throughput_ratio": 10.903590205345095,
+  "time_speedup": 10.903590205345093,
+  "input_bytes": 14400064,
+  "estimated_scratch_bytes": 540800,
+  "scratch_ratio": 0.037555388642717145,
+  "max_absolute_loss_error": 0.0,
+  "max_absolute_term_error": 0.0,
+  "max_absolute_gradient_error": 0.0,
+  "direction_mismatches": 0,
+  "update_id_mismatches": 0,
+  "thresholds": {
+    "throughput_ratio": 1.5,
+    "scratch_ratio": 0.15,
+    "absolute_error": 1e-06
+  },
+  "passed": true,
+  "checks": {
+    "numeric_parity": true,
+    "throughput_ratio": true,
+    "scratch_space": true,
+    "high_precision_tail": true
+  },
+  "comparison": {
+    "max_absolute_loss_error": 0.0,
+    "max_absolute_term_error": 0.0,
+    "max_absolute_gradient_error": 0.0,
+    "direction_mismatches": 0,
+    "update_id_mismatches": 0,
+    "high_precision_tail_error": 4.440892098500626e-16
+  },
+  "timing_rounds": {
+    "fast_seconds": [
+      0.07348748200456612,
+      0.10123755100357812,
+      0.06965069499710808,
+      0.07531048799864948,
+      0.06562209799449192
+    ],
+    "reference_seconds": [
+      0.7768942440015962,
+      0.8024790339986794,
+      0.7671861389972037,
+      0.8532849839975825,
+      0.801277389000461
+    ]
+  }
+}

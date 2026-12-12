@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantile-regression-loss"
+version = "1.0.0"
+description = "Deterministic multi-quantile pinball loss with directions, gradients, update IDs and checkpoint recovery"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+quantile-regression = "quantile_regression.cli:main"
+
+[tool.setuptools]
+packages = ["quantile_regression"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

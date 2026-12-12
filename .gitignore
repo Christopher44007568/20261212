@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Local harness traces and generated evidence.  The acceptance scripts also
+# print the same gate results; committed source and tests remain in git.
+artifacts/trace.jsonl
+artifacts/*.log
+artifacts/acceptance/checkpoint-*/

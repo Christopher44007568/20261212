@@ -1,0 +1,145 @@
+{
+  "schema": "quantile-regression-acceptance-v1",
+  "started_at": "2026-12-12T01:38:29.308994+00:00",
+  "environment": {
+    "python": "3.14.4",
+    "numpy": "2.5.5",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "working_directory": "/home/hj/userfeedback2/uid5-0019"
+  },
+  "checks": [
+    {
+      "name": "hand-computed loss, direction, gradient and update IDs",
+      "passed": true,
+      "detail": "",
+      "metrics": {
+        "loss": 0.18333333333333335,
+        "cells": 6
+      }
+    },
+    {
+      "name": "centralized Decimal high-precision parity",
+      "passed": true,
+      "detail": "",
+      "metrics": {
+        "max_loss_error": 1.1102230246251565e-16,
+        "max_term_error": 8.881784197001252e-16,
+        "max_gradient_error": 0.0,
+        "direction_mismatches": 0
+      }
+    },
+    {
+      "name": "empty batch and duplicate targets",
+      "passed": true,
+      "detail": "",
+      "metrics": {
+        "empty_cells": 0,
+        "duplicate_target_rows": 4
+      }
+    },
+    {
+      "name": "boundary quantiles and deterministic tie policies",
+      "passed": true,
+      "detail": "",
+      "metrics": {
+        "policies": [
+          "zero",
+          "left",
+          "right"
+        ],
+        "edge_quantiles": [
+          0.0,
+          0.5,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "tail batches and checkpoint recovery exactly-once",
+      "passed": true,
+      "detail": "",
+      "metrics": {
+        "total_cells": 896,
+        "checkpoint": "/home/hj/userfeedback2/uid5-0019/artifacts/acceptance/quantile-checkpoint-cr_ii99l/quantile-regression-checkpoint.json",
+        "duplicate_identity_rejected": true
+      }
+    },
+    {
+      "name": "1.5x throughput and 15% temporary-space gates",
+      "passed": true,
+      "detail": "",
+      "metrics": {
+        "throughput_ratio": 6.074087854876335,
+        "fast_samples_per_second": 1173695.0204145547,
+        "reference_samples_per_second": 193229.83935313043,
+        "scratch_ratio": 0.07511044346272477,
+        "max_error": 0.0
+      }
+    }
+  ],
+  "metrics": {
+    "canonical": {
+      "loss": 0.7710793770947018,
+      "total_loss": 690.8871218768528,
+      "cell_count": 896,
+      "direction_counts": {
+        "prediction_below_target": 427,
+        "boundary": 12,
+        "prediction_above_target": 457
+      },
+      "loss_by_quantile": [
+        0.790090089954686,
+        0.7858435621330492,
+        0.7581609013012923,
+        0.7747316950470882,
+        0.7345171584232721,
+        0.8329891835250038,
+        0.7212230492785207
+      ],
+      "max_decimal_loss_error": 8.881784197001252e-16,
+      "max_decimal_gradient_error": 0.0,
+      "max_decimal_scalar_loss_error": 1.1102230246251565e-16
+    },
+    "recovery": {
+      "checkpoint_dir": "/home/hj/userfeedback2/uid5-0019/artifacts/acceptance/quantile-checkpoint-cr_ii99l",
+      "total_cells": 896,
+      "final_update_id": 896,
+      "duplicate_identity_rejected": true,
+      "max_recovery_term_error": 0.0
+    },
+    "benchmark": {
+      "samples": 100000,
+      "quantile_count": 8,
+      "rounds": 5,
+      "seed": 20261212,
+      "fast_median_seconds": 0.08520100900204852,
+      "reference_median_seconds": 0.5175184140025522,
+      "fast_median_samples_per_second": 1173695.0204145547,
+      "reference_median_samples_per_second": 193229.83935313043,
+      "throughput_ratio": 6.074087854876335,
+      "time_speedup": 6.074087854876335,
+      "input_bytes": 7200064,
+      "estimated_scratch_bytes": 540800,
+      "scratch_ratio": 0.07511044346272477,
+      "max_absolute_loss_error": 0.0,
+      "max_absolute_term_error": 0.0,
+      "max_absolute_gradient_error": 0.0,
+      "direction_mismatches": 0,
+      "update_id_mismatches": 0,
+      "thresholds": {
+        "throughput_ratio": 1.5,
+        "scratch_ratio": 0.15,
+        "absolute_error": 1e-06
+      },
+      "passed": true,
+      "checks": {
+        "numeric_parity": true,
+        "throughput_ratio": true,
+        "scratch_space": true,
+        "high_precision_tail": true
+      }
+    }
+  },
+  "finished_at": "2026-12-12T01:38:33.174781+00:00",
+  "passed": true
+}
