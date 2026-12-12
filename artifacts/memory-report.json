@@ -1,0 +1,20 @@
+{
+  "schema": "bc1guard-memory-report/v1",
+  "width": 4097,
+  "height": 4097,
+  "input_bytes": 8405000,
+  "output_bytes": 67141636,
+  "rss_before_alloc_kib": 10752,
+  "rss_after_alloc_kib": 76452,
+  "rss_after_decode_kib": 76452,
+  "peak_rss_kib": 76304,
+  "peak_rss_bytes": 78135296,
+  "io_buffer_bytes": 75546636,
+  "decoder_heap_scratch_bytes": 0,
+  "decoder_rss_delta_bytes": 0,
+  "raw_peak_runtime_aux_ratio": 0.0385552,
+  "auxiliary_ratio_limit": 0.1,
+  "scratch_gate_passed": true,
+  "rss_delta_gate_passed": true,
+  "memory_gate_passed": true
+}
