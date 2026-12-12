@@ -1,0 +1,183 @@
+{
+  "weights_id": "rook-3x4-sharded-boundary-example",
+  "shards": [
+    {
+      "shard_id": "L",
+      "cells": [
+        {
+          "id": "r0c0",
+          "row": 0,
+          "col": 0,
+          "value": -4
+        },
+        {
+          "id": "r0c1",
+          "row": 0,
+          "col": 1,
+          "value": -1
+        },
+        {
+          "id": "r1c0",
+          "row": 1,
+          "col": 0,
+          "value": 3
+        },
+        {
+          "id": "r1c1",
+          "row": 1,
+          "col": 1,
+          "value": -3
+        },
+        {
+          "id": "r2c0",
+          "row": 2,
+          "col": 0,
+          "value": 1
+        },
+        {
+          "id": "r2c1",
+          "row": 2,
+          "col": 1,
+          "value": 4
+        }
+      ],
+      "adjacency": [
+        {
+          "source": "r0c0",
+          "target": "r0c1"
+        },
+        {
+          "source": "r1c0",
+          "target": "r1c1"
+        },
+        {
+          "source": "r2c0",
+          "target": "r2c1"
+        },
+        {
+          "source": "r0c0",
+          "target": "r1c0"
+        },
+        {
+          "source": "r0c1",
+          "target": "r1c1"
+        },
+        {
+          "source": "r1c0",
+          "target": "r2c0"
+        },
+        {
+          "source": "r1c1",
+          "target": "r2c1"
+        },
+        {
+          "source": "r0c1",
+          "target": "r0c2",
+          "boundary": true,
+          "shard_id": "L"
+        },
+        {
+          "source": "r1c1",
+          "target": "r1c2",
+          "boundary": true,
+          "shard_id": "L"
+        },
+        {
+          "source": "r2c1",
+          "target": "r2c2",
+          "boundary": true,
+          "shard_id": "L"
+        }
+      ]
+    },
+    {
+      "shard_id": "R",
+      "cells": [
+        {
+          "id": "r0c2",
+          "row": 0,
+          "col": 2,
+          "value": 2
+        },
+        {
+          "id": "r0c3",
+          "row": 0,
+          "col": 3,
+          "value": -4
+        },
+        {
+          "id": "r1c2",
+          "row": 1,
+          "col": 2,
+          "value": 0
+        },
+        {
+          "id": "r1c3",
+          "row": 1,
+          "col": 3,
+          "value": 3
+        },
+        {
+          "id": "r2c2",
+          "row": 2,
+          "col": 2,
+          "value": -2
+        },
+        {
+          "id": "r2c3",
+          "row": 2,
+          "col": 3,
+          "value": 1
+        }
+      ],
+      "adjacency": [
+        {
+          "source": "r0c2",
+          "target": "r0c3"
+        },
+        {
+          "source": "r1c2",
+          "target": "r1c3"
+        },
+        {
+          "source": "r2c2",
+          "target": "r2c3"
+        },
+        {
+          "source": "r0c2",
+          "target": "r1c2"
+        },
+        {
+          "source": "r0c3",
+          "target": "r1c3"
+        },
+        {
+          "source": "r1c2",
+          "target": "r2c2"
+        },
+        {
+          "source": "r1c3",
+          "target": "r2c3"
+        },
+        {
+          "source": "r0c2",
+          "target": "r0c1",
+          "boundary": true,
+          "shard_id": "R"
+        },
+        {
+          "source": "r1c2",
+          "target": "r1c1",
+          "boundary": true,
+          "shard_id": "R"
+        },
+        {
+          "source": "r2c2",
+          "target": "r2c1",
+          "boundary": true,
+          "shard_id": "R"
+        }
+      ]
+    }
+  ]
+}

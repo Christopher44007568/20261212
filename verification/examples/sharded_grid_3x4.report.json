@@ -1,0 +1,100 @@
+{
+  "schema_version": "spatial-audit/1.0",
+  "audit_status": "completed_with_warnings",
+  "morans_i": -0.39398084815321477,
+  "自相关值": -0.39398084815321477,
+  "adjacency_weight_identity": "rook-3x4-sharded-boundary-example",
+  "邻接权重身份": "rook-3x4-sharded-boundary-example",
+  "boundary_edge_count": 3,
+  "边界边数": 3,
+  "valid_cell_count": 12,
+  "有效格数": 12,
+  "significance_status": "not_significant",
+  "显著性状态": "不显著",
+  "significance_status_zh": "不显著",
+  "status_reason": null,
+  "counts": {
+    "cell_records": 12,
+    "raw_cell_records": 12,
+    "duplicate_cell_records": 0,
+    "valid_cells": 12,
+    "missing_cells": 0,
+    "raw_edge_records": 20,
+    "unique_physical_edges": 17,
+    "unique_weight_entries": 34,
+    "exact_duplicate_edge_records": 3,
+    "shard_count": 2,
+    "unresolved_endpoint_count": 0,
+    "weight_entries_without_valid_endpoint": 0,
+    "self_loop_weight_entries": 0,
+    "used_valid_weight_entries": 34,
+    "excluded_missing_endpoint_entries": 0
+  },
+  "adjacency_weights": {
+    "identity": "rook-3x4-sharded-boundary-example",
+    "supplied_identity": "rook-3x4-sharded-boundary-example",
+    "fingerprint": "0000000004d7a0fd",
+    "convention": "compact symmetric physical-pair kernel; explicit directed paths use the general ledger",
+    "directed_entries_after_merge": 34,
+    "weight_sum_s0": 34.0
+  },
+  "boundary": {
+    "count": 3,
+    "scope": "declared",
+    "definition": "unique edge carrying a boundary, cross-shard, or repeated-shard assertion",
+    "unique_physical_edges": 17,
+    "declared_boundary_edge_count": 3,
+    "cross_shard_boundary_edge_count": 3,
+    "outer_perimeter_edge_count": 10,
+    "boundary_incident_edge_count": 16,
+    "coordinate_verified_edge_count": 17,
+    "raw_boundary_record_count": 6,
+    "duplicate_boundary_record_count": 3,
+    "duplicate_boundary_groups": 3,
+    "unresolved_endpoints": [],
+    "direction_mismatches": [],
+    "mismatches": [],
+    "verification_status": "passed",
+    "boundary_edges": [],
+    "all_edge_checks": []
+  },
+  "moran": {
+    "value": -0.39398084815321477,
+    "n": 12,
+    "mean": 0.0,
+    "centered_sum_of_squares": 86.0,
+    "weighted_cross_product": -96.0,
+    "weight_sum_s0": 34.0,
+    "used_weight_entries": 34,
+    "formula": "n / S0 * sum(w_ij z_i z_j) / sum(z_i^2)",
+    "reason": null
+  },
+  "significance": {
+    "method": "analytic_randomization",
+    "status_code": "not_significant",
+    "status_zh": "不显著",
+    "alpha": 0.05,
+    "expected_i": -0.09090909090909091,
+    "z_score": -1.4004847451665083,
+    "p_value_two_sided": 0.16136820838726137,
+    "variance": 0.04683107951242482,
+    "standard_error": 0.21640489715444247,
+    "s0": 34.0,
+    "s1": 68.0,
+    "s2": 408.0,
+    "b2": 1.697133585722012
+  },
+  "data_quality": {
+    "warnings": [
+      "3 repeated physical adjacency records were deduplicated"
+    ],
+    "boundary_verification_status": "passed",
+    "fast_kernel": true
+  },
+  "options": {
+    "alpha": 0.05,
+    "significance_method": "auto",
+    "boundary_scope": "auto",
+    "seed": 20261212
+  }
+}

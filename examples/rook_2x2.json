@@ -1,0 +1,47 @@
+{
+  "weights_id": "rook-2x2-example",
+  "cells": [
+    {
+      "id": "a",
+      "row": 0,
+      "col": 0,
+      "value": 1
+    },
+    {
+      "id": "b",
+      "row": 0,
+      "col": 1,
+      "value": 2
+    },
+    {
+      "id": "c",
+      "row": 1,
+      "col": 0,
+      "value": 2
+    },
+    {
+      "id": "d",
+      "row": 1,
+      "col": 1,
+      "value": 1
+    }
+  ],
+  "adjacency": [
+    {
+      "source": "a",
+      "target": "b"
+    },
+    {
+      "source": "a",
+      "target": "c"
+    },
+    {
+      "source": "b",
+      "target": "d"
+    },
+    {
+      "source": "c",
+      "target": "d"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+test_constant_grid_has_undefined_i_not_zero (test_spatial_audit.DegenerateCaseTests.test_constant_grid_has_undefined_i_not_zero) ... ok
+test_coordinates_never_create_missing_adjacency (test_spatial_audit.DegenerateCaseTests.test_coordinates_never_create_missing_adjacency) ... ok
+test_empty_object_and_empty_cell_list (test_spatial_audit.DegenerateCaseTests.test_empty_object_and_empty_cell_list) ... ok
+test_single_cell (test_spatial_audit.DegenerateCaseTests.test_single_cell) ... ok
+test_asymmetric_directed_weights_keep_direction (test_spatial_audit.MoranReferenceTests.test_asymmetric_directed_weights_keep_direction) ... ok
+test_implicit_asymmetric_reverse_weights_use_directed_ledger (test_spatial_audit.MoranReferenceTests.test_implicit_asymmetric_reverse_weights_use_directed_ledger) ... ok
+test_missing_cell_is_excluded_not_zero_filled (test_spatial_audit.MoranReferenceTests.test_missing_cell_is_excluded_not_zero_filled) ... ok
+test_rook_2x2_checkerboard_matches_exact_value (test_spatial_audit.MoranReferenceTests.test_rook_2x2_checkerboard_matches_exact_value) ... ok
+test_duplicated_boundary_edges_merge_to_whole_batch (test_spatial_audit.ShardMergeTests.test_duplicated_boundary_edges_merge_to_whole_batch) ... ok
+test_fractional_values_match_fraction_oracle (test_spatial_audit.ShardMergeTests.test_fractional_values_match_fraction_oracle) ... ok
+test_random_grids_match_independent_reference (test_spatial_audit.ShardMergeTests.test_random_grids_match_independent_reference) ... ok
+test_shuffle_order_is_invariant (test_spatial_audit.ShardMergeTests.test_shuffle_order_is_invariant) ... ok
+test_streaming_auditor_merges_shards_without_raw_history (test_spatial_audit.ShardMergeTests.test_streaming_auditor_merges_shards_without_raw_history) ... ok
+test_cli_audit_writes_json_report (test_spatial_audit.VerificationAndCliTests.test_cli_audit_writes_json_report) ... ok
+test_coordinate_direction_mismatch_is_reported (test_spatial_audit.VerificationAndCliTests.test_coordinate_direction_mismatch_is_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.116s
+
+OK
+/tmp/tmpbsclrbu7/report.json

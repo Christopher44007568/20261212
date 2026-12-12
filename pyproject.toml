@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatial-audit"
+version = "1.0.0"
+description = "Dependency-free spatial autocorrelation audit for sharded grid adjacency"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Codex" }]
+dependencies = []
+
+[project.scripts]
+spatial-audit = "spatial_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["spatial_audit*"]
+
+[tool.setuptools.package-data]
+spatial_audit = ["py.typed"]

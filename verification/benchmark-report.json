@@ -1,0 +1,90 @@
+{
+  "threshold_relations_per_second": 500000,
+  "measured_relation_count": 1001112,
+  "measured_cell_count": 501264,
+  "grid_side": 708,
+  "repeats": 7,
+  "audit_median_relations_per_second": 667770.5223785397,
+  "audit_slowest_relations_per_second": 629056.2828297011,
+  "audit_fastest_relations_per_second": 707866.8429370339,
+  "end_to_end_median_relations_per_second": 667734.6593580042,
+  "threshold_passed": true,
+  "median_threshold_passed": true,
+  "max_resident_set_mib": 698.95,
+  "python": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_count": 16,
+  "runs": [
+    {
+      "repeat": 1,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.5440444220002973,
+      "serialization_seconds": 8.954000077210367e-05,
+      "audit_relations_per_second": 648369.9469624503,
+      "end_to_end_relations_per_second": 648332.3498063872,
+      "serialized_report_bytes": 2831
+    },
+    {
+      "repeat": 2,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.4276619569936884,
+      "serialization_seconds": 9.288000001106411e-05,
+      "audit_relations_per_second": 701224.8208309062,
+      "end_to_end_relations_per_second": 701179.2039226815,
+      "serialized_report_bytes": 2831
+    },
+    {
+      "repeat": 3,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.4142659880017163,
+      "serialization_seconds": 7.76189990574494e-05,
+      "audit_relations_per_second": 707866.8429370339,
+      "end_to_end_relations_per_second": 707827.9952938284,
+      "serialized_report_bytes": 2831
+    },
+    {
+      "repeat": 4,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.4693283550004708,
+      "serialization_seconds": 8.756900206208229e-05,
+      "audit_relations_per_second": 681339.8765449396,
+      "end_to_end_relations_per_second": 681299.2724844558,
+      "serialized_report_bytes": 2831
+    },
+    {
+      "repeat": 5,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.5914506019980763,
+      "serialization_seconds": 7.185900176409632e-05,
+      "audit_relations_per_second": 629056.2828297011,
+      "end_to_end_relations_per_second": 629027.8802418362,
+      "serialized_report_bytes": 2831
+    },
+    {
+      "repeat": 6,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.4991856729975552,
+      "serialization_seconds": 8.051899931160733e-05,
+      "audit_relations_per_second": 667770.5223785397,
+      "end_to_end_relations_per_second": 667734.6593580042,
+      "serialized_report_bytes": 2831
+    },
+    {
+      "repeat": 7,
+      "relations": 1001112,
+      "cells": 501264,
+      "audit_seconds": 1.5291409679994103,
+      "serialization_seconds": 7.904999802121893e-05,
+      "audit_relations_per_second": 654689.1496274306,
+      "end_to_end_relations_per_second": 654655.3067693895,
+      "serialized_report_bytes": 2831
+    }
+  ],
+  "measurement_scope": "Complete audit_payload normalization, shard deduplication, boundary and direction verification, Moran calculation, and analytic significance."
+}
