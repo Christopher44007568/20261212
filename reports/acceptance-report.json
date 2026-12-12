@@ -1,0 +1,125 @@
+{
+  "schema": "addrnorm-acceptance/1.0",
+  "status": "passed",
+  "started_at": "2026-12-12T01:02:31.412158+00:00",
+  "finished_at": "2026-12-12T01:02:34.720554+00:00",
+  "duration_seconds": 3.308,
+  "requirements": {
+    "throughput_gate_addresses_per_second": 20000000,
+    "memory_temporary_ratio_limit": 0.2,
+    "differential_oracle": "Go net/netip"
+  },
+  "checks": {
+    "build": {
+      "name": "build",
+      "command": [
+        "make",
+        "-j4",
+        "all"
+      ],
+      "returncode": 0,
+      "duration_seconds": 1.356
+    },
+    "cpp_unit_tests": {
+      "name": "cpp_unit_tests",
+      "command": [
+        "/home/hj/feedback-4175/uid5-0043/build/test_addrnorm"
+      ],
+      "returncode": 0,
+      "duration_seconds": 0.001
+    },
+    "cli_contract_tests": {
+      "name": "cli_contract_tests",
+      "command": [
+        "/usr/bin/python3",
+        "/home/hj/feedback-4175/uid5-0043/tests/test_cli_contract.py"
+      ],
+      "returncode": 0,
+      "duration_seconds": 0.043
+    },
+    "differential": {
+      "name": "differential_against_go_netip",
+      "command": [
+        "/usr/bin/python3",
+        "/home/hj/feedback-4175/uid5-0043/tests/differential_fuzz.py",
+        "--count",
+        "30000",
+        "--report",
+        "/home/hj/feedback-4175/uid5-0043/reports/differential-report.json"
+      ],
+      "returncode": 0,
+      "duration_seconds": 0.997
+    },
+    "differential_summary": {
+      "case_count": 30083,
+      "mismatch_count": 0,
+      "duplicate_identity_groups": 27
+    },
+    "memory": {
+      "name": "memory_gate",
+      "command": [
+        "/usr/bin/python3",
+        "/home/hj/feedback-4175/uid5-0043/scripts/memory_check.py"
+      ],
+      "returncode": 0,
+      "duration_seconds": 0.191
+    },
+    "memory_summary": {
+      "output_text_bytes": 43474433,
+      "temporary_upper_bound_bytes": 3835249,
+      "temporary_ratio_of_output": 0.08821849384441656,
+      "budget_ratio": 0.2
+    },
+    "serial_diagnostic_benchmark": {
+      "name": "serial_diagnostic_benchmark",
+      "command": [
+        "/home/hj/feedback-4175/uid5-0043/build/addrnorm-bench",
+        "--count",
+        "1000000",
+        "--rounds",
+        "3",
+        "--threads",
+        "1",
+        "--min-rps",
+        "0",
+        "--report",
+        "/home/hj/feedback-4175/uid5-0043/artifacts/benchmark-serial.json"
+      ],
+      "returncode": 0,
+      "duration_seconds": 0.368
+    },
+    "serial_summary": {
+      "threads": 1,
+      "count": 1000000,
+      "best_addresses_per_second": 12880100.0,
+      "median_addresses_per_second": 12846700.0
+    },
+    "throughput_gate": {
+      "name": "throughput_gate",
+      "command": [
+        "/home/hj/feedback-4175/uid5-0043/build/addrnorm-bench",
+        "--count",
+        "2000000",
+        "--rounds",
+        "7",
+        "--threads",
+        "8",
+        "--min-rps",
+        "20000000",
+        "--report",
+        "/home/hj/feedback-4175/uid5-0043/artifacts/benchmark.json"
+      ],
+      "returncode": 0,
+      "duration_seconds": 0.351
+    },
+    "performance_summary": {
+      "threads": 8,
+      "count": 2000000,
+      "gate_addresses_per_second": 20000000,
+      "best_addresses_per_second": 68084400.0,
+      "median_addresses_per_second": 63582300.0,
+      "pass": true
+    }
+  },
+  "error": null
+}

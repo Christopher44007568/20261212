@@ -1,0 +1,9 @@
+{
+  "schema": "addrnorm-differential/1.0",
+  "case_count": 100083,
+  "random_count": 100000,
+  "seed": 20261212,
+  "mismatch_count": 0,
+  "duplicate_identity_groups": 29,
+  "mismatches": []
+}
