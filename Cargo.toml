@@ -1,0 +1,25 @@
+[package]
+name = "fitshead"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Streaming FITS header card parser with chunk-equivalent diagnostics"
+
+[lib]
+name = "fitshead"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fitshead"
+path = "src/main.rs"
+
+[[bin]]
+name = "fitshead-bench"
+path = "src/bin/bench.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
