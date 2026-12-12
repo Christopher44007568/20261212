@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monotonic-calibration"
+version = "1.0.0"
+description = "Exact weighted isotonic calibration with recoverable segment identity and audit events"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["monotonic_calibration*"]
+
