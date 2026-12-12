@@ -1,0 +1,21 @@
+{
+  "n_samples": 1000000,
+  "rounds": 3,
+  "chunk_count": 100,
+  "workload": "deterministic-lcg-sorted-scores-with-periodic-folds-and-1e6-tail-weight",
+  "segment_count": 862,
+  "violation_count": 999120,
+  "core_pava_median_seconds": 0.8282629850000376,
+  "stream_add_median_seconds": 0.9144604469984188,
+  "finish_median_seconds": 1.7184640380000928,
+  "end_to_end_median_seconds": 2.6394956069998443,
+  "core_pava_samples_per_second": 1207345.9977207053,
+  "stream_add_samples_per_second": 1093541.009107996,
+  "end_to_end_samples_per_second": 378860.26305481896,
+  "performance_gate_samples_per_second": 800000,
+  "gate_passed": true,
+  "machine": {
+    "python": "3.12.3",
+    "processor_count": 16
+  }
+}

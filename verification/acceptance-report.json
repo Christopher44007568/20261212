@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-12T00:14:03.685849+00:00",
+  "all_passed": true,
+  "elapsed_seconds": 11.405,
+  "checks": [
+    {
+      "name": "unittest-contract-suite",
+      "passed": true,
+      "duration_seconds": 0.145,
+      "detail": "14 stdlib unittest cases; full log artifacts/unittest.log"
+    },
+    {
+      "name": "deterministic-edge-traps",
+      "passed": true,
+      "checks": [
+        {
+          "name": "known-fold-weighted-pava",
+          "passed": true,
+          "max_abs_error": 0.0,
+          "segments": [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "violation_positions": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "name": "recovery-matches-full-batch",
+          "passed": true,
+          "recovery": {
+            "state": "recovered",
+            "recovery_count": 1,
+            "checkpoint_ids": [
+              "CP-000001"
+            ],
+            "last_reason": "acceptance-interruption",
+            "status": "recovered"
+          }
+        },
+        {
+          "name": "extreme-weights-and-high-weight-tail",
+          "passed": true,
+          "last_segment_weight": 1000000000002.0,
+          "last_segment_value": 0.2500000000005
+        },
+        {
+          "name": "empty-batch-contract",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "random-high-precision-and-recovery-audit",
+      "passed": true,
+      "cases": 120,
+      "checked_samples": 16521,
+      "worst_reference_abs_error": 3.3306690738754696e-16,
+      "worst_chunk_vs_full_abs_error": 0.0,
+      "identity_mismatches": 0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "throughput-gate-800k-samples-per-second",
+      "passed": true,
+      "stream_add_samples_per_second": 1093541.009107996,
+      "core_pava_samples_per_second": 1207345.9977207053,
+      "segment_count": 862,
+      "violation_count": 999120,
+      "gate": 800000
+    }
+  ],
+  "artifacts": {
+    "unittest_log": "artifacts/unittest.log",
+    "benchmark_report": "artifacts/benchmark-report.json"
+  }
+}

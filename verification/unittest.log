@@ -1,0 +1,19 @@
+test_duplicate_features_are_deterministic_and_chunk_stable (test_contract.BasicPavaTests.test_duplicate_features_are_deterministic_and_chunk_stable) ... ok
+test_empty_input_and_empty_shards (test_contract.BasicPavaTests.test_empty_input_and_empty_shards) ... ok
+test_extreme_weights_and_high_weight_tail_are_retained (test_contract.BasicPavaTests.test_extreme_weights_and_high_weight_tail_are_retained) ... ok
+test_invalid_stream_order_and_weights (test_contract.BasicPavaTests.test_invalid_stream_order_and_weights) ... ok
+test_known_fold_weights_and_violations (test_contract.BasicPavaTests.test_known_fold_weights_and_violations) ... ok
+test_monotone_input_has_one_sample_segments_without_folds (test_contract.BasicPavaTests.test_monotone_input_has_one_sample_segments_without_folds) ... ok
+test_tied_targets_coalesce_into_one_plateau (test_contract.BasicPavaTests.test_tied_targets_coalesce_into_one_plateau) ... ok
+test_state_size_tracks_live_knots (test_contract.EngineStateTests.test_state_size_tracks_live_knots) ... ok
+test_cli_fit_json_roundtrip (test_contract.PredictionAndCliTests.test_cli_fit_json_roundtrip) ... ok
+test_predictions_are_step_function (test_contract.PredictionAndCliTests.test_predictions_are_step_function) ... ok
+test_checkpoint_json_is_portable_and_contains_status (test_contract.RecoveryAndRandomContractTests.test_checkpoint_json_is_portable_and_contains_status) ... ok
+test_multiple_checkpoint_generations_keep_identity (test_contract.RecoveryAndRandomContractTests.test_multiple_checkpoint_generations_keep_identity) ... ok
+test_random_chunking_checkpoint_recovery_matches_full_batch (test_contract.RecoveryAndRandomContractTests.test_random_chunking_checkpoint_recovery_matches_full_batch) ... ok
+test_weights_partition_segments_without_reuse (test_contract.WeightIdentityTests.test_weights_partition_segments_without_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.102s
+
+OK
